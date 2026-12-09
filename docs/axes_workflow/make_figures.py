@@ -94,12 +94,13 @@ INDEXES = {
 }
 
 
-def fig_workflow():
+def fig_workflow(order=None, out=None, paper=False):
     fig = plt.figure(figsize=(17, 6.2))
     W = [0.02, 0.27, 0.52, 0.765]
     w = 0.21
     titles = ["I   Categories", "II   Indexes per axis", "III   Remove redundancy", "IV   PCA → axis"]
-    subt = ["criticality / phase transitions\n+ power as reference",
+    subt = ["phase transitions\n(power: low- vs high-frequency dominance)" if paper else
+            "criticality / phase transitions\n+ power as reference",
             "accepted in the literature\nand used on EEG",
             "correlation matrix per database\nkeep one of each pair with |ρ| > 0.8",
             "1st principal component\nof the remaining indexes"]
@@ -111,7 +112,7 @@ def fig_workflow():
                                            transform=fig.transFigure, arrowstyle="-|>", mutation_scale=22,
                                            color=INK2, lw=1.6))
     # I - four icons
-    names = list(AX_COL)
+    names = order or list(AX_COL)
     for k, nm in enumerate(names):
         y0 = 0.62 - k * 0.19
         ax = fig.add_axes([W[0] + 0.1, y0 + 0.01, 0.11, 0.13])
@@ -120,7 +121,8 @@ def fig_workflow():
                  color=INK)
         fig.add_artist(Rectangle((W[0] + 0.004, y0 + 0.066), 0.008, 0.018, color=AX_COL[nm],
                                  transform=fig.transFigure))
-    fig.text(W[0] + w / 2, 0.025, "Power = classic EEG analysis, kept as reference",
+    fig.text(W[0] + w / 2, 0.025, "Power = most used in EEG; low- vs high-frequency dominance" if paper else
+             "Power = classic EEG analysis, kept as reference",
              ha="center", fontsize=8.5, color=INK2, style="italic")
     # II - lists
     for k, nm in enumerate(names):
@@ -167,13 +169,15 @@ def fig_workflow():
     fig.text(W[3] + w / 2, 0.085, "Axis = w₁·z(index 1) + w₂·z(index 2) + …", ha="center", fontsize=9.5)
     fig.text(W[3] + w / 2, 0.045, "one score per subject on each of the 4 axes", ha="center", fontsize=8.5,
              color=INK2, style="italic")
-    fig.savefig(OUT / "fig0_workflow.png")
+    fig.savefig(out or OUT / "fig0_workflow.png")
     plt.close(fig)
 
 
 # --------------------------------------------------------------------------- fig 1
-def fig_categories():
-    fig, axs = plt.subplots(1, 4, figsize=(17, 4))
+def fig_categories(order=None, out=None, paper=False):
+    fig, axs0 = plt.subplots(1, 4, figsize=(17, 4))
+    order = order or ["Avalanches", "Synchronization", "Chaos", "Power"]
+    axs = [axs0[order.index(n)] for n in ["Avalanches", "Synchronization", "Chaos", "Power"]]
     sub, crit, sup = "#84b9f3", INK, "#c8361f"
     # avalanches: size distribution
     ax = axs[0]; s = np.logspace(0, 3, 200)
@@ -223,15 +227,16 @@ def fig_categories():
     ax.loglog(f, p, color=INK, lw=2, label="PSD")
     ax.loglog(f, ap, color=INK2, lw=1.2, ls="--", label="aperiodic 1/f^β")
     ax.set_ylim(1e-4, 2); ax.set_xlabel("frequency (Hz)"); ax.set_ylabel("power")
-    ax.set_title("Power (reference axis)\nclassic spectral EEG statistics", loc="left", color="#b07800",
+    ax.set_title("Power\nlow- vs high-frequency dominance" if paper else
+                 "Power (reference axis)\nclassic spectral EEG statistics", loc="left", color="#b07800",
                  weight="bold", fontsize=10.5)
     ax.legend(frameon=False, fontsize=8, loc="upper right")
-    for a in axs:
+    for a in axs0:
         a.tick_params(labelsize=8)
     fig.text(0.995, 0.005, "schematic curves (textbook behaviour, not data)", ha="right", fontsize=8,
              color=INK2, style="italic")
     fig.tight_layout()
-    fig.savefig(OUT / "fig1_categories.png")
+    fig.savefig(out or OUT / "fig1_categories.png")
     plt.close(fig)
 
 
