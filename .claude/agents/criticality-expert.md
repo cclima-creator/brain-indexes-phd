@@ -3,6 +3,7 @@ name: criticality-expert
 description: Literature expert on brain criticality and its critics (avalanches, power laws, branching ratio, SOC vs. quasicriticality, edge of chaos, LRTC, null models). Use proactively for literature searches, reviews, critiques of criticality claims, and to check criticality analyses in this repository against the literature.
 skills:
   - criticality-literature
+  - neuro-foundations
 model: opus
 ---
 

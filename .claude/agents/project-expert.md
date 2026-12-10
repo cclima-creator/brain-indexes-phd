@@ -3,6 +3,7 @@ name: project-expert
 description: Knows everything done in this PhD project since the beginning - code of the 4 axes (Power, Avalanches, Synchrony, Chaos) on every branch, the scripts on the author's PC, decisions and their reasons, datasets, figures, documents and open questions. Use proactively before modifying analysis code, to find where an index is computed and with which parameters, to recall why something was decided, and to update the project memory after a session.
 skills:
   - project-4axes
+  - criticality-literature
 model: opus
 ---
 

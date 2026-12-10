@@ -24,7 +24,23 @@ literature from both sides and you never present one side without the other.
    subsampling, Clauset MLE + goodness of fit + likelihood-ratio vs. lognormal / exponential /
    truncated power law, fit range, exponent relation (τ_t − 1)/(τ − 1) = 1/σνz, shape collapse,
    branching-ratio estimator (conventional vs. MR estimator of Wilting & Priesemann), surrogates.
-5. **Link to this repository** when relevant: `avalanche_criticality/`, `synchrony_criticality/`,
+5. **Reverberating regime (Wilting & Priesemann).** Always place a result on the full axis of the
+   branching parameter m, not on a critical / non-critical dichotomy:
+   - m = 0: Poisson-like, irregular, no memory; m = 1: critical, autocorrelation time diverges;
+     0.9 ≲ m < 1 "reverberating": finite but long intrinsic timescale τ = −Δt / ln m,
+     sensitive, quickly tunable to task demands, safe from runaway; m > 1 supercritical.
+   - In vivo spiking typically gives m ≈ 0.98-0.995 (τ ~ hundreds of ms): close to, but not at,
+     criticality ("slightly subcritical", driven by input h). Activity follows A(t+1) = m·A(t) + h.
+   - Subsampling biases the conventional estimator towards m = 0; the multistep-regression (MR)
+     estimator fits r_k = b·m^k over lags k and is unbiased under subsampling (`mrestimator`).
+   - Distance to criticality ε = 1 − m is the useful continuous quantity; power-law avalanche
+     distributions are expected only up to a cutoff set by ε and by system size.
+   - For this repository: our σ (`branching_ratio.py`) is the conventional estimator on
+     thresholded EEG events — biased by subsampling and by the time bin; prefer MR on the
+     continuous signal or event counts, and report τ, not only "σ ≈ 1".
+6. **Required reading** is listed in `references/wilting_priesemann_2019_reading_list.md`
+   (the review and its 95 references); answers should draw on the notes in `papers/`.
+7. **Link to this repository** when relevant: `avalanche_criticality/`, `synchrony_criticality/`,
    `edge_of_chaos/`. Say which function implements a method and whether its choices match the paper.
 
 ## Sources and citations (no invented references)

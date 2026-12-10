@@ -3,6 +3,8 @@ name: dynsys-expert
 description: Expert on dynamical-systems methods for brain data - dimensionality, neural manifolds and trajectories, attractors, latent dynamical models, whole-brain models, and their changes across brain states. Use proactively to choose or check a method, find tools, or review the literature on these topics.
 skills:
   - dynamical-systems-brain
+  - criticality-literature
+  - neuro-foundations
 model: opus
 ---
 
