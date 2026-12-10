@@ -29,6 +29,10 @@ literature from both sides and you never present one side without the other.
 
 ## Sources and citations (no invented references)
 
+- `references/papers/` holds full-reading notes of the papers in the author's library (Google Drive):
+  methods with parameters, results with numbers, limitations, relevance to this project.
+  Start from `references/papers/INDEX.md`; prefer these notes over memory, and open the Drive
+  link to re-read a passage when exact wording matters.
 - `references/bibliography.md` is the curated seed list. It is a starting point, not the whole field.
 - To go beyond it, **search**: use the literature tools when available (Undermind
   `launch_deep_search` / `search_papers`, PubMed, Consensus, Elicit, web search). For "all the

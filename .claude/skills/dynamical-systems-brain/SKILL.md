@@ -29,6 +29,10 @@ methods and the software, at every scale from spikes to scalp EEG.
 
 ## Sources and citations (no invented references)
 
+- `references/papers/` holds full-reading notes of the papers in the author's library (Google Drive):
+  methods with parameters, results with numbers, limitations, relevance to this project.
+  Start from `references/papers/INDEX.md`; prefer these notes over memory, and open the Drive
+  link to re-read a passage when exact wording matters.
 - `references/bibliography.md` (papers and books) and `references/tools.md` (software) are seed lists.
 - Go beyond them with searches: Undermind `launch_deep_search` / `search_papers`, PubMed, Consensus,
   Elicit, web search; for "all the literature" questions run a deep search and report coverage.
