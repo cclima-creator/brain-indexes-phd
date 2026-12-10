@@ -29,7 +29,7 @@ Does the test used by Fontenele et al. (2019, PRL "Criticality between cortical 
 
 ## Limitations and criticisms
 - Authors: they make no claim about the bulk scaling itself and say their results should not be read as showing that systems satisfying or failing the relation are (non-)critical.
-- Own: very short paper; only two control models; the t-test on n = 14 tests absence of a difference (low power can favour "consistency"); no statement on what a better test would be. The pro side later answered (Carvalho et al. 2021, Front Neural Circuits, subsampled directed percolation explains Fontenele's exponents; not read here) – the debate is not closed. The arXiv/eNeuro wording differs on the Brunel regime (AI vs "parameters of Fig. 7"), so check the figure if the regime matters.
+- Own: very short paper; only two control models; the t-test on n = 14 tests absence of a difference (low power can favour "consistency"); no statement on what a better test would be. Fontenele's group published follow-ups (e.g. Carvalho et al. 2021, listed among critical-exponent datasets in Tian et al. 2022; not read here, title/venue to verify) – the debate is not closed. The arXiv/eNeuro wording differs on the Brunel regime (AI vs "parameters of Fig. 7"), so check the figure if the regime matters.
 
 ## Relevance to this project
 - Axis: Avalanches. Our `avalanche_criticality/power_law.py` computes DCC = |(alpha-1)/(tau-1) - 1/(sigma nu z)| following Maschke et al. 2024 / Ma et al. 2019. This paper is the direct warning that DCC ≈ 0 (or a non-significant t-test) is not proof of criticality, especially when fits are on the bulk with `xmin='min'` and a cutoff – exactly the Fontenele-style fit that yields false positives.
