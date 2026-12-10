@@ -30,7 +30,7 @@ Can non-critical networks reproduce all the usual hallmarks of criticality: powe
 - Conclusion is cautionary: not "the brain is not critical", but that more discriminating methods are needed.
 
 ## Limitations and criticisms
-- Common-input/latent-variable mechanism is similar to Priesemann & Shriki 2018 and Schwab et al. 2014 (critics agree), but proponents reply that a "shared slowly fluctuating rate" may itself be the signature of a near-critical (reverberating) population; the argument shifts the question to where the common fluctuation comes from.
+- Common-input/latent-variable mechanism is similar to Priesemann & Shriki (cited by O'Byrne & Jerbi 2022 as a non-critical power-law mechanism) and Schwab et al. 2014 (critics agree), but proponents reply that a "shared slowly fluctuating rate" may itself be the signature of a near-critical (reverberating) population; the argument shifts the question to where the common fluctuation comes from.
 - Bin width and threshold choices for avalanches not reported (per reader), which matters for reproduction.
 - My reading is second-hand (sub-agent); verify numbers against the PDF before quoting in a paper.
 

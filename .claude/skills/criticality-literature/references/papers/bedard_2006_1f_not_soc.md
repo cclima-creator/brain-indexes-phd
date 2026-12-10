@@ -24,7 +24,7 @@ Does the 1/f power spectrum of cortical LFPs indicate self-organized criticality
 
 ## Limitations and criticisms
 - 8 recording sites: subsampling; small bins (≤ 16 ms) – both later used by proponents (Priesemann 2009; Hengen & Shew 2025) to dismiss the negative result. Dehghani et al. 2012 repeated it with 96-electrode arrays.
-- The 1/f filter is postulated here; its physical basis (ionic diffusion) is developed in Bédard & Destexhe 2009 and is debated (e.g. Logothetis et al. 2007 found nearly resistive tissue).
+- The 1/f filter is postulated here; its physical basis (ionic diffusion) is developed in Bédard & Destexhe 2009 and is debated (Logothetis et al. measured nearly resistive tissue; discussed in Bédard & Destexhe's later model).
 - Fit comparison by Pearson correlation is weak statistics.
 
 ## Relevance to this project
@@ -38,4 +38,4 @@ Does the 1/f power spectrum of cortical LFPs indicate self-organized criticality
 ## Related papers cited that we should know
 - Bak, Tang & Wiesenfeld 1987 – SOC and 1/f.
 - Beggs & Plenz 2003 – neuronal avalanches in vitro.
-- Bédard, Kröger & Destexhe 2004/2005 – low-pass filtering of LFPs by extracellular media (titles from Undermind author search: "Modeling extracellular field potentials and the frequency-filtering properties of extracellular space"; "Model of low-pass filtering of local field potentials in brain tissue").
+- Bédard and colleagues 2003 and 2005 (years from Undermind cite keys Bed03, Bed05) – low-pass filtering of LFPs by extracellular media (titles from Undermind author search: "Modeling extracellular field potentials and the frequency-filtering properties of extracellular space"; "Model of low-pass filtering of local field potentials in brain tissue").
