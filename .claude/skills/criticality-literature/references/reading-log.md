@@ -10,3 +10,6 @@ authors | year | title | venue | DOI/PMID | side (pro / critic / method / state)
 | Worrell, Cranstoun, Echauz, Litt | 2002 | Evidence for SOC in human epileptic hippocampus | NeuroReport 13:2017 | — | pro (weak) | Power-law interictal energy and waiting times in SOZ |
 | Bruining et al. | 2020 | Measurement of E/I ratio in ASD using critical brain dynamics | Sci Rep 10:9195 | 10.1038/s41598-020-65500-4 | method | fE/I ≈ 1 at rest; lower with zolpidem and eyes open |
 | Sorrentino et al. | 2021 | Flexible brain dynamics underpins complex behaviours in PD | Sci Rep 11:4051 | 10.1038/s41598-021-83425-4 | application | Smaller avalanche repertoire in PD |
+| O'Byrne, Jerbi | 2022 | How critical is brain criticality? | Trends Neurosci 45:820 | 10.1016/j.tins.2022.08.007 | pro (review) | Avalanche vs edge-of-chaos vs synchrony criticality; distance to criticality as biomarker |
+| Hengen, Shew | 2025 | Is criticality a unified setpoint of brain function? | Neuron 113:2582 | 10.1016/j.neuron.2025.05.020 | pro (viewpoint) | Negative spike-avalanche reports linked to small time bins |
+| Tian et al. | 2022 | Theoretical foundations of studying criticality in the brain | Netw Neurosci 6:1148 | 10.1162/netn_a_00269 | theory | Power laws necessary, not sufficient; fitting recipes |

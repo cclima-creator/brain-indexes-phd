@@ -67,6 +67,20 @@ medium), so they are not sufficient evidence of criticality.
 - Bédard C, Gomes JM, Bal T, Destexhe A 2017, *J Integr Neurosci* — Framework to reconcile frequency scaling from intracellular recordings, LFP, EEG and MEG (1/f filtering of ionic diffusion). PMID 28891497, doi:10.3233/JIN-160001
 - Destexhe A, Touboul JD 2021, *eNeuro* 8(2):ENEURO.0551-20.2021 — Is there sufficient evidence for criticality in cortical systems? Replicates the analysis used to claim universal criticality across preparations on spike trains of two non-critical systems and finds the same signatures; the criteria used are not sufficient. PMID 33811087, doi:10.1523/ENEURO.0551-20.2021
 
+Destexhe's arguments (synthesis from the full-reading notes in `papers/`):
+1. Thresholding a noisy continuous signal produces apparent power laws (Touboul & Destexhe 2010; Dehghani 2012).
+2. Exponents depend on the detection threshold (same sources; Dehghani tested 17 levels).
+3. In vivo firing and spike avalanches are Poisson-like in wake, SWS and REM, cat/monkey/human (Bédard 2006; Dehghani 2012).
+4. A shared slowly fluctuating input gives τ ≈ 3/2, α ≈ 2 and shape collapse without criticality (Touboul & Destexhe 2017).
+5. The crackling scaling relation is not sufficient: it fails in the tails of non-critical models but passes on bulk fits with cutoffs (2017; Destexhe & Touboul 2021).
+6. Fitting choices (xmin = 1, xmax = N, log-log regression, no exponential alternatives) bias towards power laws (Dehghani 2012; 2010).
+7. 1/f spectra can come from extracellular filtering, not SOC (Bédard 2006; Bédard & Destexhe 2009).
+8. "Universal" criticality across cultures, slices and anesthesia weakens the functional claim (2021).
+9. Volume conduction may inflate large LFP avalanches (proposed, Dehghani 2012).
+10. The position is agnostic: asks for a precise definition of the transition and tests with non-critical controls.
+Counterpoint: Hengen & Shew 2025 blame small time bins and subsampling for negative results.
+Controls this implies for our EEG: time-shuffled events per channel; Poisson events with a common OU or envelope-derived rate at matched event rate; common-threshold and time-bin sweeps; positive and negative excursions separately; exponential, lognormal, two-exponential and truncated power law with Clauset xmin. IPS photic drive and ayahuasca alpha modulation are shared inputs of the kind in argument 4.
+
 Implication for this project: our avalanches come from thresholded scalp EEG (`avalanche_criticality/binarization.py`); Touboul & Destexhe 2010/2017 apply directly — always report threshold dependence, Clauset/LR tests and a stochastic or phase-randomized surrogate before calling an exponent "critical".
 
 ## Brain states (anesthesia, sleep, psychedelics, epilepsy, disorders)
