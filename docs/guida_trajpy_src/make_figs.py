@@ -67,7 +67,7 @@ for a, k in zip(ax, ["browniano", "confinato", "diretto", "sub"]):
     a.plot(*r[0], "ko", ms=4)
     a.plot(*r[-1], "s", color="k", ms=4)
     a.set_title(lab[k]); a.set_aspect("equal", "datalim"); a.set_xticks([]); a.set_yticks([])
-fig.suptitle("Tipi di moto usati negli esempi (● inizio, ■ fine)", y=1.02)
+fig.suptitle("Tipi di moto usati negli esempi (● inizio, ■ fine)", y=1.1)
 save(fig, "00_tipi")
 
 # 1. MSD
