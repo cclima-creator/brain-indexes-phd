@@ -19,7 +19,7 @@ def alpha_and_D(r, dt=1.0, max_lag=None):
 
 def gyration(r):
     """Tensore di girazione d x d e autovalori in ordine decrescente."""
-    T = np.cov((r - r.mean(0)).T, bias=True)
+    T = np.atleast_2d(np.cov((r - r.mean(0)).T, bias=True))
     lam, vec = np.linalg.eigh(T)  # simmetrico: autovalori reali >= 0
     return T, lam[::-1], vec[:, ::-1]
 
@@ -64,3 +64,36 @@ def all_indices(r, dt=1.0):
     return dict(alpha=a, D=D, anisotropy=anisotropy(lam), kurtosis=kurtosis_main_axis(r),
                 gaussianity=gaussianity(r), straightness=straightness(r),
                 efficiency=efficiency(r), fractal_dim=katz_fd(r))
+
+
+def participation_ratio(r):
+    """Numero effettivo di dimensioni usate dalla traiettoria (da 1 a d)."""
+    _, lam, _ = gyration(r)
+    return np.sum(lam) ** 2 / np.sum(lam ** 2)
+
+
+def zscore_axes(r, ref=None):
+    """z-score di ogni asse; ref = punti di riferimento comuni (es. tutte le finestre di tutti i soggetti)."""
+    ref = r if ref is None else ref
+    return (r - ref.mean(0)) / ref.std(0)
+
+
+def per_axis(r, fn):
+    """Applica un indice a ogni asse separatamente: un valore per Power, Avalanches, Synchrony, Chaos."""
+    return [fn(r[:, [q]]) for q in range(r.shape[1])]
+
+
+def shuffled_surrogate(r, rng):
+    """Permuta i passi in modo indipendente su ogni asse: rompe gli accoppiamenti tra assi."""
+    dr = np.diff(r, axis=0)
+    dr = np.column_stack([rng.permutation(dr[:, q]) for q in range(r.shape[1])])
+    return np.vstack([r[:1], r[0] + np.cumsum(dr, axis=0)])
+
+
+# Esempio con r = array (N, 4): colonne Power, Avalanches, Synchrony, Chaos
+# r = zscore_axes(r, ref=tutte_le_finestre)
+# ind4d = all_indices(r, dt=durata_passo_s)
+# alpha_per_asse = per_axis(r, lambda x: alpha_and_D(x)[0])
+# pr = participation_ratio(r)
+# rng = np.random.default_rng(0)
+# pr_null = [participation_ratio(shuffled_surrogate(r, rng)) for _ in range(200)]
