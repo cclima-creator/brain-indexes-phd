@@ -5,11 +5,11 @@
 - Read: full (main text, figure captions, methods, Table 1; supplementary figures referenced but not included in the file)
 
 ## Question
-Can a receptor-informed whole-brain model (Deco et al. 2018 Dynamic Mean-Field with 5HT2A-R gain modulation) reproduce the entropy increase reported under psychedelics (Entropic Brain Hypothesis, EBH), and what explains its regional pattern: receptor density or structural connectivity?
+Can a receptor-informed whole-brain model (Deco et al. Dynamic Mean-Field with 5HT2A-R gain modulation) reproduce the entropy increase reported under psychedelics (Entropic Brain Hypothesis, EBH), and what explains its regional pattern: receptor density or structural connectivity?
 
 ## Data and methods
-- Model: Dynamic Mean-Field (DMF; Deco et al. 2014/2018): per region one excitatory and one inhibitory pool (NMDA and GABA-A gating), coupled through excitatory long-range connections weighted by structural connectivity C; feedback inhibitory control J_FIC tuned so each region fires ~3 Hz; Gaussian noise sigma = 0.01 nA; Euler-Maruyama integration.
-- 5HT2A-R action = response-gain modulation of the F-I curve of both E and I pools: g_NM_n = 1 + s_NM * d_rec_n. Fitted (Supp. Fig. 1, from Deco et al. 2018 LSD fMRI fit): global coupling G = 2.4, s_NM = 0.025.
+- Model: Dynamic Mean-Field (DMF; Deco et al., refs 18-20): per region one excitatory and one inhibitory pool (NMDA and GABA-A gating), coupled through excitatory long-range connections weighted by structural connectivity C; feedback inhibitory control J_FIC tuned so each region fires ~3 Hz; Gaussian noise sigma = 0.01 nA; Euler-Maruyama integration.
+- 5HT2A-R action = response-gain modulation of the F-I curve of both E and I pools: g_NM_n = 1 + s_NM * d_rec_n. Fitted (Supp. Fig. 1, from the Deco et al. LSD fMRI fit): global coupling G = 2.4, s_NM = 0.025.
 - Key parameters (Table 1): I0 = 0.382 nA, W_I = 0.7, w+ = 1.4, J_NMDA = 0.15 nA, thresholds 0.403/0.288 nA, gains gE = 310, gI = 615 nC^-1, dE = 0.16 s, dI = 0.087 s, gamma = 0.641, tau_NMDA = 100 ms, tau_GABA = 10 ms.
 - Inputs: AAL 90 regions; SC from dMRI of 16 healthy subjects (thresholded at 0.1%, averaged, symmetric); 5HT2A-R density from PET (Beliveau et al.).
 - Conditions: "placebo" (no modulation) vs "5HT2A-R" (modulation). 1000 simulations per condition.
@@ -43,11 +43,11 @@ Can a receptor-informed whole-brain model (Deco et al. 2018 Dynamic Mean-Field w
 
 ## Related papers cited that we should know
 - Carhart-Harris et al. 2014: the entropic brain hypothesis.
-- Deco et al. 2018 (Curr Biol): whole-brain multimodal model with serotonin receptor maps for LSD (basis of this model; see deco_2018 note).
-- Deco et al. 2014: dynamic mean-field with feedback inhibitory control.
+- Deco et al. 2018 (Current Biology, ref 18): whole-brain multimodal model with serotonin receptor maps for LSD (basis of this model; see deco_2018 note).
+- Deco et al. (refs 19-20; year not checked in this note): original dynamic mean-field with feedback inhibitory control.
 - Schartner et al. 2017: increased MEG signal diversity (LZ) under ketamine, LSD, psilocybin.
 - Lebedev et al. 2016: LSD sample entropy in fMRI predicts personality change.
 - Timmermann et al. 2019: DMT EEG correlates (alpha suppression, increased signal diversity).
-- Beliveau et al. 2017: PET atlas of serotonin receptors.
-- Kringelbach et al. 2020: extended DMF with dynamic receptor-neurotransmitter coupling for psilocybin.
+- Beliveau et al. (ref 22): public PET atlas of serotonin receptors used for the 5HT2A map.
+- Kringelbach et al. (ref 41): extension of the DMF reproducing dynamical features of placebo and psychedelic states.
 - Mediano/Rosas work on multivariate information measures (cited as future direction).

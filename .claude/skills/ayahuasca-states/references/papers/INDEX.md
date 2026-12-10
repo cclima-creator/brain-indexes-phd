@@ -8,3 +8,4 @@ Notes stored in the criticality skill and relevant here:
 | ../../../criticality-literature/references/papers/walter_2022_meditation_complexity_criticality.md | Walter & Hinterberger 2022 | Meditation lowers DFA; criticality indices disagree. |
 | ../../../criticality-literature/references/papers/lendner_2020_spectral_slope_arousal.md | Lendner et al. 2020 | Aperiodic slope as arousal confound. |
 | ../../../criticality-literature/references/papers/maschke_2024_criticality_anesthesia_pci.md | Maschke et al. 2024 | Anesthesia template; ketamine (psychedelic-like) differs from propofol/xenon. |
+| ../../../criticality-literature/references/papers/gervais_2023_scoping_review_criticality_asc.md | Gervais et al. 2023 | Psychedelics closer to criticality — evidence thin (4 studies, none ayahuasca). |
