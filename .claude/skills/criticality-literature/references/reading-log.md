@@ -13,3 +13,6 @@ authors | year | title | venue | DOI/PMID | side (pro / critic / method / state)
 | O'Byrne, Jerbi | 2022 | How critical is brain criticality? | Trends Neurosci 45:820 | 10.1016/j.tins.2022.08.007 | pro (review) | Avalanche vs edge-of-chaos vs synchrony criticality; distance to criticality as biomarker |
 | Hengen, Shew | 2025 | Is criticality a unified setpoint of brain function? | Neuron 113:2582 | 10.1016/j.neuron.2025.05.020 | pro (viewpoint) | Negative spike-avalanche reports linked to small time bins |
 | Tian et al. | 2022 | Theoretical foundations of studying criticality in the brain | Netw Neurosci 6:1148 | 10.1162/netn_a_00269 | theory | Power laws necessary, not sufficient; fitting recipes |
+| Beggs | 2022 | The Cortex and the Critical Point | MIT Press (open access) | ISBN 9780262544030 | pro (book) | Six signatures; slightly subcritical with MR estimator |
+| Vranic-Peters | 2026 | Dynamical and statistical properties of brain states (PhD thesis) | Univ. Melbourne | — | pro (weak) | IPS reduces EEG distance to criticality in PS, NPS, controls; γ target wrong |
+| Vranic-Peters et al. | 2024 | Response to photic stimulation as a measure of cortical excitability in epilepsy patients | Front Neurosci 17:1308013 | — | early-warning | Variance and ACF width rise before PPR in GGE |
