@@ -8,39 +8,39 @@ author to put the PDF on Drive). Starred (*) = marked of special interest by the
 
 | # | reference | status |
 |---|---|---|
-| 0 | Wilting & Priesemann 2019, Curr Opin Neurobiol — the review itself | todo |
-| 1 | Arviv, Goldstein & Shriki 2015, J Neurosci 35:13927 — near-critical dynamics in stimulus-evoked activity | todo |
-| 2 | Bak, Tang & Wiesenfeld 1987, PRL 59:381 — SOC: an explanation of 1/f noise | todo |
-| 3* | Barnett, Lizier, Harré, Seth & Bossomaier 2013, PRL 111 — information flow in kinetic Ising peaks in the disordered phase (transfer entropy not maximal at criticality) | todo |
-| 4 | Bédard, Kröger & Destexhe 2006, PRL 97 — does 1/f reflect SOC? | todo |
-| 5 | Beggs 2008, Phil Trans R Soc A 366:329 — the criticality hypothesis | todo |
-| 6* | Beggs & Plenz 2003, J Neurosci 23:11167 — neuronal avalanches (first evidence) | todo |
-| 7 | Bellay, Klaus, Seshadri & Plenz 2015, eLife 4 — irregular spiking organizes as avalanches in the awake state | todo |
-| 8 | Bertschinger & Natschläger 2004, Neural Comput 16:1413 — real-time computation at the edge of chaos | todo |
-| 9* | Boedecker et al. 2012, Theory Biosci 131:205 — information processing in echo state networks at the edge of chaos | todo |
-| 10 | Botcharova, Berthouze, Brookes, Barnes & Farmer 2015, Front Physiol 6:183 — LRTC of phase synchrony in MEG | todo |
-| 11 | Botcharova, Farmer & Berthouze 2012, PRE 86:051920 — power-law phase-locking intervals do not imply critical interaction | todo |
-| 12 | Brunel 2000, J Physiol Paris 94:445 — random E/I spiking networks | todo |
-| 13* | Chaudhuri, Knoblauch, Gariel, Kennedy & Wang 2015, Neuron 88:419 — large-scale hierarchical dynamical processing near a phase transition | todo |
-| 14 | Chen, Hasson & Honey 2015, Neuron 88:244 — processing timescales as organizing principle | todo |
-| 15* | Clawson, Wright, Wessel & Shew 2017, PLoS Comput Biol 13 — adaptation to scale-free dynamics: discrimination vs detection trade-off | todo |
-| 16 | Dahmen, Diesmann & Helias 2016, arXiv:1605.04153 — covariance distributions and operational regime | todo |
-| 17 | Dehghani et al. 2012, Front Physiol 3 — avalanches in cat, monkey, human | todo |
-| 18 | Del Papa, Priesemann & Triesch 2017, PLoS ONE 12 — criticality meets learning (SORN) | todo |
-| 19 | di Santo, Villegas, Burioni & Muñoz 2018, PNAS 115:E1356 — Landau-Ginzburg theory, edge of synchronization | read? (check papers/) |
-| 20 | Dunkelmann & Radons 1994, ICANN — neural networks and Abelian sandpiles | todo |
-| 21 | Fagerholm, Dinov, Knöpfel & Leech 2018, PLoS ONE 13 — avalanche patterns in mice under anesthesia | todo |
-| 22 | Fagerholm et al. 2015, J Neurosci 35:4626 — focused attention incurs subcritical dynamics | todo |
-| 23 | Fagerholm et al. 2016, Cereb Cortex 26:3945 — cortical entropy, MI and scale-free dynamics in waking mice | todo |
-| 24 | Fekete et al. 2018, NeuroImage 183:919 — criticality, anesthesia and information integration (voltage imaging) | todo |
-| 25 | Friedman et al. 2012, PRL 108:208102 — universal critical dynamics | todo |
-| 26 | Gautam, Hoang, McClanahan, Grady & Shew 2015, PLoS Comput Biol 11 — sensory dynamic range at criticality | todo |
-| 27 | Girardi-Schappo, Kinouchi & Tragtenberg 2013, PRE 88 — critical avalanches and subsampling in map-based networks | todo |
-| 28 | Gollo 2017, J R Soc Interface 14:20170207 — critical sensitivity and subcritical specificity | todo |
-| 29 | Hahn et al. 2010, J Neurophysiol 104:3312 — avalanches in spontaneous activity in vivo | todo |
-| 30 | Hahn et al. 2017, PLoS Comput Biol 13 — spontaneous activity transiently poised close to criticality | todo |
-| 31 | Haldeman & Beggs 2005, PRL 94:058101 — critical branching maximizes metastable states | todo |
-| 32 | Harris 1963, The Theory of Branching Processes (book) | todo |
+| 0 | Wilting & Priesemann 2019, Curr Opin Neurobiol — the review itself | read |
+| 1 | Arviv, Goldstein & Shriki 2015, J Neurosci 35:13927 — near-critical dynamics in stimulus-evoked activity | read |
+| 2 | Bak, Tang & Wiesenfeld 1987, PRL 59:381 — SOC: an explanation of 1/f noise | abstract only |
+| 3* | Barnett, Lizier, Harré, Seth & Bossomaier 2013, PRL 111 — information flow in kinetic Ising peaks in the disordered phase (transfer entropy not maximal at criticality) | abstract only |
+| 4 | Bédard, Kröger & Destexhe 2006, PRL 97 — does 1/f reflect SOC? | read (bedard_2006 note) |
+| 5 | Beggs 2008, Phil Trans R Soc A 366:329 — the criticality hypothesis | abstract only |
+| 6* | Beggs & Plenz 2003, J Neurosci 23:11167 — neuronal avalanches (first evidence) | read (beggs_2003 note) |
+| 7 | Bellay, Klaus, Seshadri & Plenz 2015, eLife 4 — irregular spiking organizes as avalanches in the awake state | read |
+| 8 | Bertschinger & Natschläger 2004, Neural Comput 16:1413 — real-time computation at the edge of chaos | abstract only |
+| 9* | Boedecker et al. 2012, Theory Biosci 131:205 — information processing in echo state networks at the edge of chaos | abstract only |
+| 10 | Botcharova, Berthouze, Brookes, Barnes & Farmer 2015, Front Physiol 6:183 — LRTC of phase synchrony in MEG | read |
+| 11 | Botcharova, Farmer & Berthouze 2012, PRE 86:051920 — power-law phase-locking intervals do not imply critical interaction | read |
+| 12 | Brunel 2000, J Physiol Paris 94:445 — random E/I spiking networks | abstract only |
+| 13* | Chaudhuri, Knoblauch, Gariel, Kennedy & Wang 2015, Neuron 88:419 — large-scale hierarchical dynamical processing near a phase transition | read (preprint) |
+| 14 | Chen, Hasson & Honey 2015, Neuron 88:244 — processing timescales as organizing principle | abstract only |
+| 15* | Clawson, Wright, Wessel & Shew 2017, PLoS Comput Biol 13 — adaptation to scale-free dynamics: discrimination vs detection trade-off | read |
+| 16 | Dahmen, Diesmann & Helias 2016, arXiv:1605.04153 — covariance distributions and operational regime | read (PNAS 2019 published version) |
+| 17 | Dehghani et al. 2012, Front Physiol 3 — avalanches in cat, monkey, human | read (dehghani_2012 note) |
+| 18 | Del Papa, Priesemann & Triesch 2017, PLoS ONE 12 — criticality meets learning (SORN) | read |
+| 19 | di Santo, Villegas, Burioni & Muñoz 2018, PNAS 115:E1356 — Landau-Ginzburg theory, edge of synchronization | read (disanto_2018 note) |
+| 20 | Dunkelmann & Radons 1994, ICANN — neural networks and Abelian sandpiles | not accessible |
+| 21 | Fagerholm, Dinov, Knöpfel & Leech 2018, PLoS ONE 13 — avalanche patterns in mice under anesthesia | read |
+| 22 | Fagerholm et al. 2015, J Neurosci 35:4626 — focused attention incurs subcritical dynamics | read |
+| 23 | Fagerholm et al. 2016, Cereb Cortex 26:3945 — cortical entropy, MI and scale-free dynamics in waking mice | read |
+| 24 | Fekete et al. 2018, NeuroImage 183:919 — criticality, anesthesia and information integration (voltage imaging) | abstract only |
+| 25 | Friedman et al. 2012, PRL 108:208102 — universal critical dynamics | abstract only |
+| 26 | Gautam, Hoang, McClanahan, Grady & Shew 2015, PLoS Comput Biol 11 — sensory dynamic range at criticality | read |
+| 27 | Girardi-Schappo, Kinouchi & Tragtenberg 2013, PRE 88 — critical avalanches and subsampling in map-based networks | read (arXiv preprint) |
+| 28 | Gollo 2017, J R Soc Interface 14:20170207 — critical sensitivity and subcritical specificity | read |
+| 29 | Hahn et al. 2010, J Neurophysiol 104:3312 — avalanches in spontaneous activity in vivo | abstract only (PMC no text) |
+| 30 | Hahn et al. 2017, PLoS Comput Biol 13 — spontaneous activity transiently poised close to criticality | read |
+| 31 | Haldeman & Beggs 2005, PRL 94:058101 — critical branching maximizes metastable states | abstract only |
+| 32 | Harris 1963, The Theory of Branching Processes (book) | not accessible (book) |
 | 33 | Hasson et al. 2008, J Neurosci 28:2539 — hierarchy of temporal receptive windows | read |
 | 34 | Hoffmann & Payton 2018, Sci Rep 8 — optimization by SOC | read |
 | 35 | Honey et al. 2012, Neuron 76:423 — slow cortical dynamics, long timescales | read |

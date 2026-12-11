@@ -48,7 +48,7 @@ Six controversial questions on the network theory of epilepsy, each argued pro a
 
 ## Related papers cited that we should know
 (Reference list not in the PMC XML; papers identified from text descriptions are marked *.)
-- Spencer 2002 (Epilepsia) - neural networks in human epilepsy, origin of the network theory [ref 3]*.
+- *Spencer 2002 (Epilepsia) - neural networks in human epilepsy, origin of the network theory [3].
 - *Meisel et al. 2012 (PLoS Comput Biol) - failure of adaptive self-organized criticality during epileptic seizure attacks [58].
 - *Lehnertz group: Rings et al. 2019 (Sci Rep) - precursors of seizures due to specific spatial-temporal modifications of evolving large-scale epileptic brain networks (bottlenecks) [69]; Fruengel et al. 2020 - pre-ictal increase in brain resilience [104]; Wilkat et al. 2019 (Chaos) - no evidence for CSD [105] (note in this folder).
 - *Jirsa et al. 2014 (Brain) - onset/offset bifurcation classes [73]; Saggio et al. 2017 - fast-slow bursters in the unfolding of a high codimension singularity [74].
