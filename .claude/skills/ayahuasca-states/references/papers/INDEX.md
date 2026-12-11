@@ -12,3 +12,4 @@ Notes stored in the criticality skill and relevant here:
 - Soto-Angona et al. 2024 (psychedelics and seizure risk) → `../../../dynamical-systems-brain/references/papers/sotoangona_2024_psychedelics_seizure_risk.md`
 - Freidel et al. 2024 (psychedelics, epilepsy and seizures) → `../../../dynamical-systems-brain/references/papers/freidel_2024_psychedelics_epilepsy_review.md`
 - Herzog 2023, Deco 2018 (receptor-informed whole-brain models) → `../../../dynamical-systems-brain/references/papers/`
+- Bressloff et al. 2001 (geometric hallucinations as V1 Turing patterns when excitability rises) → `../../../dynamical-systems-brain/references/papers/bressloff_2001_geometric_hallucinations_v1.md`

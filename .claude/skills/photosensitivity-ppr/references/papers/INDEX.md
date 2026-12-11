@@ -12,3 +12,4 @@
 - Vranic-Peters et al. 2024 (IPS, early-warning signals before PPR) → `../../../dynamical-systems-brain/references/papers/vranicpeters_2024_photic_stimulation_excitability.md`
 - Fisher et al. 2022 (visually sensitive seizures, clinical review) → `../../../dynamical-systems-brain/references/papers/fisher_2022_visually_sensitive_seizures.md`
 - Soto-Angona 2024 (psychedelics blocked photic paroxysms in baboons) → `../../../dynamical-systems-brain/references/papers/sotoangona_2024_psychedelics_seizure_risk.md`
+- V1 network models (visual system): Somers 1995 (less inhibition → runaway excitation), Bressloff 2001 (flicker-induced patterns, hysteresis), Ben-Yishai 1995, McLaughlin 2000, Maama 2024 (gamma synchrony with recurrent excitation), Gilbert 1989, Bosking 1997 → `../../../dynamical-systems-brain/references/papers/`

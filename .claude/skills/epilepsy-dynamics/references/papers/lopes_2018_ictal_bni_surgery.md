@@ -42,9 +42,10 @@ Functional connectivity (FC) changes across the peri-ictal period. How does brai
 - BNI = ∫_{K1}^{K2} BNI*(K) dK; ΔBNI = (BNI_pre - BNI_post)/BNI_pre
 
 ## Related papers cited that we should know
+(The PMC XML has numbered citations without the reference list: authors named in the text are certain; items marked * are identified from context.)
 - Goodfellow et al. 2016 (Sci Rep) - BNI predicts surgery outcome (Wendling model).
-- Lopes et al. 2017 (PLoS Comput Biol) - theta model vs neural mass equivalence for node removal ("an optimal strategy for epilepsy surgery").
+- *Lopes et al. 2017 (PLoS Comput Biol) - theta model vs neural mass equivalence for node removal ("an optimal strategy for epilepsy surgery").
 - Sinha et al. 2017 (Brain) - predicting surgery targets with a subcritical Hopf network model.
-- Schindler et al. 2007/2008 (Brain; Chaos) - dynamics of ictal correlations; increased correlation at seizure end.
-- Rummel et al. 2015 (Brain) - resected brain tissue, seizure onset zone and quantitative EEG measures.
-- Petkov et al. 2014; Schmidt et al. 2014 (Front Neurol) - BNI as a marker of IGE from scalp EEG.
+- *Schindler et al. 2007/2008 (Brain; Chaos) - dynamics of ictal correlations; increased correlation at seizure end.
+- *Rummel et al. 2015 (Brain) - resected brain tissue, seizure onset zone and quantitative EEG measures.
+- *Petkov et al. 2014; Schmidt et al. 2014 (Front Neurol) - BNI as a marker of IGE from scalp EEG.

@@ -44,9 +44,10 @@ Can a network-dynamics model placed on patient-specific functional networks quan
 - ΔBNI = (BNI_pre - BNI_post^(n_s)) / BNI_pre for a set of removed nodes n_s.
 
 ## Related papers cited that we should know
-- Wendling et al. 2002 (Eur J Neurosci) - neural mass model with fast/slow inhibition reproducing epileptiform rhythms.
-- Goodfellow, Schindler & Baier 2012 (J Theor Biol) - self-organized transients in a neural mass model of epileptogenic tissue dynamics (SNIC, noise-driven).
-- Terry, Benjamin & Richardson 2012 (Epilepsia) - focal vs generalized discharges from network structure.
-- Rummel et al. 2015 (Brain) / 2011 (Phys Rev E) - surrogate-corrected FC and resected tissue.
-- Weiss et al. 2013 (Neurology) - phase-locked high gamma in resected tissue predicts outcome (AUC 0.79).
-- Petkov et al. 2014 (Front Neurol) - BNI on scalp EEG networks in IGE.
+(The PMC XML has numbered citations without the reference list: authors named in the text are certain; items marked * are identified from context.)
+- *Wendling et al. 2002 (Eur J Neurosci) - neural mass model with fast/slow inhibition reproducing epileptiform rhythms.
+- *Goodfellow, Schindler & Baier 2012 (J Theor Biol) - self-organized transients in a neural mass model of epileptogenic tissue dynamics (SNIC, noise-driven).
+- *Terry, Benjamin & Richardson 2012 (Epilepsia) - focal vs generalized discharges from network structure.
+- *Rummel et al. 2015 (Brain) / 2011 (Phys Rev E) - surrogate-corrected FC and resected tissue.
+- *Weiss et al. 2013 (Neurology) - phase-locked high gamma in resected tissue predicts outcome (AUC 0.79).
+- *Petkov et al. 2014 (Front Neurol) - BNI on scalp EEG networks in IGE.

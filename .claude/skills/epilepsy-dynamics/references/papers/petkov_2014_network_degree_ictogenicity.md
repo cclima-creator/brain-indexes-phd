@@ -40,10 +40,9 @@ Can the higher mean node degree of resting-state EEG functional networks in idio
 - BNI = mean over nodes of (time on limit cycle / total time)
 
 ## Related papers cited that we should know
+(The PMC XML has numbered citations without the reference list: authors named in the text are certain; items marked * are identified from context.)
 - Chowdhury et al. 2014 (PLoS ONE) - higher mean degree of resting EEG networks in IGE and their unaffected relatives.
 - Lopes da Silva et al. 2003 (Epilepsia) - bistability: seizures as noise-driven jumps between coexisting attractors.
 - Kalitzin et al. 2010 (Epilepsy Res / IEEE TBME) - Z6 normal-form model of bistable seizure transitions; "relative impulse response" excitability.
 - Benjamin et al. 2012 (J Math Neurosci) - escape times in small networks of bistable nodes depend on topology.
-- Goodfellow, Schindler & Baier 2011/2012 - spatiotemporal intermittency / self-organized transient seizure models.
-- Terry, Benjamin & Richardson 2012 (Epilepsia) - seizure generation: role of nodes and networks.
 - Clemens et al. 2013 - no efficiency differences in JME resting EEG networks.
