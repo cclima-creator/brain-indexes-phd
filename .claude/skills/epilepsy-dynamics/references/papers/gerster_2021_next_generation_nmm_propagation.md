@@ -4,7 +4,7 @@
 - Read: partial (introduction, methods, healthy-subject results, patient recruitment results and discussion read; section 3.2.1 on patient bifurcation diagrams only skimmed; supplementary not available)
 
 ## Question
-Using a "next-generation" neural mass model (exact mean field of quadratic integrate-and-fire neurons, Montbrió-Pazó-Roxin 2015) on individual diffusion-MRI connectomes, how do excitability and network topology shape recruitment of regions after a brief perturbation, and does the simulated recruitment order match the clinically and SEEG-defined propagation zone (PZ)?
+Using a "next-generation" neural mass model (exact mean field of quadratic integrate-and-fire neurons, Montbrió et al. 2015) on individual diffusion-MRI connectomes, how do excitability and network topology shape recruitment of regions after a brief perturbation, and does the simulated recruitment order match the clinically and SEEG-defined propagation zone (PZ)?
 
 ## Data and methods
 - Connectomes: 20 healthy subjects (Prague, 30-direction DTI, AAL 90 regions) and 15 drug-resistant focal epilepsy patients (Marseille, 64-direction DTI, 88 regions; the text names both Desikan-Killiany and AAL2 for the patient parcellation).
@@ -44,7 +44,7 @@ Using a "next-generation" neural mass model (exact mean field of quadratic integ
 - Asymptomatic event: only stimulated node stays in HA; generalized event: (nearly) all nodes reach HA.
 
 ## Related papers cited that we should know
-- Montbrió, Pazó & Roxin 2015 (exact QIF mean field); Ott & Antonsen 2008.
+- Montbrió et al. 2015 (exact QIF mean field); Ott & Antonsen 2008.
 - Proix et al. 2017, 2018; Olmi et al. 2019 (same Marseille data, Epileptor-based propagation predictions).
 - Rabuffo et al. 2020 (delayed next-generation network, near-critical cascades at rest).
 - Goodfellow et al. 2011, 2012 (spatio-temporal transients in excitable media as alternative to parameter modulation).
