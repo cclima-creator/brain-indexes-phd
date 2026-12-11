@@ -13,3 +13,10 @@
 | hodgkin_1952_membrane_current_excitation.md | Hodgkin & Huxley 1952 | Membrane current and excitation | model | (see note) |
 | hansel_1993_phase_dynamics_hh.md | Hansel et al. 1993 | Phase dynamics for weakly coupled HH neurons | model | (see note) |
 | carlu_2019_mean_field_hh.md | Carlu et al. | Mean-field approach from IaF to HH | model | (see note) |
+| fulcher_2013_highly_comparative_tsa.md | Fulcher, Little & Jones 2013 | Highly comparative time-series analysis | method | 200 of 9,613 methods reproduce the full set; ApEn/SampEn/LZ/entropy cluster together; DFA on self-affine series ~ simple linear statistics: check any new complexity index for redundancy. |
+| fulcher_2017_hctsa_software.md | Fulcher & Jones 2017 | hctsa: automated time-series phenotyping | method | 7,749 features with permutation/FDR selection; SampEn(2, 0.15) a top feature, our MSE setting. |
+| fulcher_2013_2017_hctsa_riassunto.md | the author's summary (no date) | Riassunto tecnico hctsa | summary | Secondary summary with some errors; catch22 = fast option, hctsa = exploratory. |
+| stilo_nd_sax_symbolic_representation.md | Stilo (no date) | SAX symbolic representation (slides) | method | Our LZ median binarization is the 2-letter no-averaging case of SAX: a way to test LZ sensitivity to symbolization. |
+| cofre_2025_entropy_complexity_review.md | Cofré & Destexhe 2025 | Entropy and complexity tools across scales | review | Catalogue of entropy/complexity measures with pitfalls (noise, filtering, parameters, non-stationarity); no redundancy analysis. |
+| lau_2022_eeg_complexity_review.md | Lau, Pham, Chen & Makowski 2022 | Complexity measures for EEG | review | Predictability vs regularity measures; Katz FD and LZC robust on short noisy EEG; consistent consciousness findings, mixed psychiatric ones; high values may mean randomness. |
+| steeghsturchina_2025_macroscopic_var_eeg.md | Steeghs-Turchina, Srinivasan, Nunez & Nunez 2025 | Slow-wave EEG from simple statistical models of long-range connections | model | A linear 5-region VAR with tractography delays reproduces alpha peaks and coherence: a natural linear null model for Chaos indices. |
