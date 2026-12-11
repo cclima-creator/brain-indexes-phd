@@ -10,6 +10,7 @@ Claude.ai, quindi si scrivono una volta sola. In Claude Code ogni skill ha anche
 | criticità e oppositori | `criticality-literature` | `criticality-expert` |
 | sistemi dinamici, dimensionalità, attrattori | `dynamical-systems-brain` | `dynsys-expert` |
 | il tuo surrogato (stile testi e figure) | `my-style` | `my-surrogate` |
+| epilessia come malattia dinamica (modelli, transizioni, VEP) | `epilepsy-dynamics` | `epilepsy-dynsys-expert` |
 
 ## Claude Code
 Già attivi in questo repository. Esempi:

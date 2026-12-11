@@ -19,9 +19,9 @@ prima di chiudere il lavoro aggiorna questo artifact:
 
 ## Esperti (subagenti in `.claude/agents/`)
 
-- `criticality-expert`, `dynsys-expert`, `aya-expert`, `ppr-expert`, `project-expert`, `my-surrogate`.
-- **Regola:** ogni volta che una domanda va a `dynsys-expert`, `aya-expert`, `ppr-expert` o
-  `project-expert` e tocca dinamica cerebrale, stati o risultati, consulta in parallelo anche
+- `criticality-expert`, `dynsys-expert`, `aya-expert`, `ppr-expert`, `epilepsy-dynsys-expert`, `project-expert`, `my-surrogate`.
+- **Regola:** ogni volta che una domanda va a `dynsys-expert`, `aya-expert`, `ppr-expert`,
+  `epilepsy-dynsys-expert` o `project-expert` e tocca dinamica cerebrale, stati o risultati, consulta in parallelo anche
   `criticality-expert` e integra la sua risposta (regime riverberante, modelli nulli, critiche).
 - Prima di modificare il codice di analisi, chiedi a `project-expert` dove e come è calcolato l'indice.
 - Testi per l'autrice: passa la bozza finale a `my-surrogate`.
