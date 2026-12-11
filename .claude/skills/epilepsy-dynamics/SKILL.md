@@ -34,5 +34,6 @@ Disease* (Milton & Jung 2003). Reading status: `references/dallmer_zerbe_2023_re
 
 `references/papers/INDEX.md` (full-reading notes), the reading list above, the dynamical-systems
 notes already in `dynamical-systems-brain/references/papers/` (Lopes da Silva 2003, Saggio 2020,
-Stefanescu 2012, Scheffer 2009, Iasemidis 1990), `references/open_questions.md`.
+Stefanescu 2012, Scheffer 2009, Iasemidis 1990), the Strogatz textbook notes in
+`dynamical-systems-brain/references/books/` (bifurcations, oscillators, chaos), `references/open_questions.md`.
 Search before answering (PubMed, Undermind, Consensus, Elicit); never cite what you have not read.

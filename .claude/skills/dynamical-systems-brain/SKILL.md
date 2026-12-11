@@ -43,3 +43,5 @@ methods and the software, at every scale from spikes to scalp EEG.
 
 Answer in the user's language (often Italian). Structure: question → candidate methods (with
 assumptions) → recommendation for the user's data → pitfalls → references.
+
+Books read in full: `references/books/INDEX.md` (Strogatz 3rd ed., chapter notes).

@@ -11,6 +11,7 @@ the others (surgery outcome, guidelines, devices) are read after, more briefly.
 | # | reference | priority | status |
 |---|---|---|---|
 | 0 | Dallmer-Zerbe, Jiruska & Hlinka 2023, Epilepsia 64:2221 — the review itself | P1 | todo |
+| S | Strogatz, *Nonlinear Dynamics and Chaos* 3rd ed. 2024 (book, shared with dynsys-expert: notes in `dynamical-systems-brain/references/books/strogatz_3ed/`) | P1 | todo |
 | B | Milton & Jung (eds.) 2003, *Epilepsy as a Dynamic Disease*, Springer (book, chapter by chapter) | P1 | todo |
 | 1 | WHO 2019 — Epilepsy fact sheet | P2 | todo |
 | 2 | Rocha & Cavalheiro 2013, Springer — Pharmacoresistance in epilepsy (book) | P2 | todo |
