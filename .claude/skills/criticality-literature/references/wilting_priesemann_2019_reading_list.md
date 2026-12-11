@@ -73,34 +73,34 @@ author to put the PDF on Drive). Starred (*) = marked of special interest by the
 | 62 | Petermann et al. 2009, PNAS 106:15921 — avalanches in awake monkeys | read (SI missing) |
 | 63 | Pinheiro Neto, Spitzner & Priesemann — coarse sampling bias (then in preparation; find published version) | read (published PLoS Comput Biol 2022) |
 | 64 | Poil et al. 2012, J Neurosci 32:9817 — avalanches and oscillations from balanced E/I | read |
-| 65 | Ponce-Alvarez et al. 2018, Neuron — whole-brain crackling noise (zebrafish) | todo |
-| 66 | Priesemann, Munk & Wibral 2009, BMC Neurosci 10:40 — subsampling effects in avalanche distributions | todo |
-| 67 | Priesemann & Shriki 2018, PLoS Comput Biol 14:e1006081 — time-varying drive and apparent criticality | todo |
-| 68 | Priesemann et al. 2013, PLoS Comput Biol 9:e1002985 — avalanches from wake to deep sleep | todo |
-| 69 | Priesemann et al. 2014, Front Syst Neurosci 8:108 — driven, slightly subcritical state | todo |
-| 70 | Pruessner 2012, Self-Organised Criticality (book) | todo |
-| 71 | Ribeiro et al. 2010, PLoS ONE 5:e14129 — spike avalanches across sleep-wake | todo |
-| 72 | Ribeiro et al. 2014, PLoS ONE 9:e94992 — undersampled critical branching fails to reproduce spike avalanches | todo |
-| 73 | Roli, Villani, Filisetti & Serra 2018, J Syst Sci Complex 31:647 — dynamical criticality: overview and open questions | todo |
-| 74* | Savin & Tkačik 2017, Curr Opin Neurobiol 46:120 — maximum entropy models (thermodynamic criticality) | todo |
-| 75 | Scheffer et al. 2012, Science 338:344 — anticipating critical transitions | todo |
-| 76 | Scott et al. 2014, J Neurosci 34:16611 — voltage imaging of waking mouse cortex, critical dynamics (listed as Sharp et al. in the review) | todo |
-| 77 | Shew & Plenz 2013, Neuroscientist 19:88 — functional benefits of criticality | todo |
-| 78 | Shriki et al. 2013, J Neurosci 33:7079 — avalanches in resting MEG | todo |
-| 79 | Shriki & Yellin 2016, PLoS Comput Biol 12 — optimal information representation and criticality | todo |
-| 80 | Steinmetz, Koch, Harris & Carandini 2018, Curr Opin Neurobiol 50:92 — Neuropixels | todo |
-| 81 | Stringer et al. 2019, Nature — high-dimensional geometry of V1 responses | todo |
-| 82 | Tagliazucchi et al. 2012, Front Physiol 3 — criticality in fMRI (point process) | todo |
-| 83 | Tagliazucchi et al. 2016, J R Soc Interface 13:20151027 — unconsciousness as departure from criticality | todo |
-| 84 | Tanaka, Kaneko & Aoyagi 2009, Neural Comput 21:1038 — recurrent infomax, avalanches | todo |
-| 85 | Tetzlaff et al. 2010, PLoS Comput Biol 6:e1001013 — SOC in developing networks | todo |
-| 86 | Tkačik et al. 2013, J Stat Mech — simplest maximum entropy model | todo |
-| 87 | Tkačik et al. 2015, PNAS 112:11508 — thermodynamics and signatures of criticality | todo |
-| 88 | Tomen, Rotermund & Ernst 2014, Front Syst Neurosci 8 — marginally subcritical dynamics under attention | todo |
-| 89 | Touboul & Destexhe 2010, PLoS ONE 5 — power laws from stochastic dynamics | todo |
-| 90 | Williams-García, Moore, Beggs & Ortiz 2014, PRE 90:062714 — quasicritical dynamics, Widom line | todo |
-| 91 | Wilting et al. 2018, Front Syst Neurosci 12:55 — reverberating regime enables rapid tuning | todo |
-| 92* | Wilting & Priesemann 2018, Nat Commun 9:2325 — MR estimator, collective state without subsampling bias | todo |
-| 93 | Wilting & Priesemann 2019, Cereb Cortex — reverberating model of cortical spike propagation | todo |
-| 94 | Yu et al. 2017, eLife 6 — maintained avalanche dynamics during task in primates | todo |
-| 95* | Zierenberg, Wilting & Priesemann 2018, PRX 8:031018 — homeostatic plasticity and input shape network dynamics | todo |
+| 65 | Ponce-Alvarez et al. 2018, Neuron — whole-brain crackling noise (zebrafish) | read |
+| 66 | Priesemann, Munk & Wibral 2009, BMC Neurosci 10:40 — subsampling effects in avalanche distributions | read |
+| 67 | Priesemann & Shriki 2018, PLoS Comput Biol 14:e1006081 — time-varying drive and apparent criticality | read |
+| 68 | Priesemann et al. 2013, PLoS Comput Biol 9:e1002985 — avalanches from wake to deep sleep | read |
+| 69 | Priesemann et al. 2014, Front Syst Neurosci 8:108 — driven, slightly subcritical state | read |
+| 70 | Pruessner 2012, Self-Organised Criticality (book) | not accessible (book; TOC stub note) |
+| 71 | Ribeiro et al. 2010, PLoS ONE 5:e14129 — spike avalanches across sleep-wake | read |
+| 72 | Ribeiro et al. 2014, PLoS ONE 9:e94992 — undersampled critical branching fails to reproduce spike avalanches | read |
+| 73 | Roli, Villani, Filisetti & Serra 2018, J Syst Sci Complex 31:647 — dynamical criticality: overview and open questions | read (arXiv) |
+| 74* | Savin & Tkačik 2017, Curr Opin Neurobiol 46:120 — maximum entropy models (thermodynamic criticality) | abstract only |
+| 75 | Scheffer et al. 2012, Science 338:344 — anticipating critical transitions | abstract only |
+| 76 | Scott et al. 2014, J Neurosci 34:16611 — voltage imaging of waking mouse cortex, critical dynamics (listed as Sharp et al. in the review) | read |
+| 77 | Shew & Plenz 2013, Neuroscientist 19:88 — functional benefits of criticality | abstract only |
+| 78 | Shriki et al. 2013, J Neurosci 33:7079 — avalanches in resting MEG | read |
+| 79 | Shriki & Yellin 2016, PLoS Comput Biol 12 — optimal information representation and criticality | read |
+| 80 | Steinmetz, Koch, Harris & Carandini 2018, Curr Opin Neurobiol 50:92 — Neuropixels | read |
+| 81 | Stringer et al. 2019, Nature — high-dimensional geometry of V1 responses | read |
+| 82 | Tagliazucchi et al. 2012, Front Physiol 3 — criticality in fMRI (point process) | read |
+| 83 | Tagliazucchi et al. 2016, J R Soc Interface 13:20151027 — unconsciousness as departure from criticality | read |
+| 84 | Tanaka, Kaneko & Aoyagi 2009, Neural Comput 21:1038 — recurrent infomax, avalanches | abstract only |
+| 85 | Tetzlaff et al. 2010, PLoS Comput Biol 6:e1001013 — SOC in developing networks | read |
+| 86 | Tkačik et al. 2013, J Stat Mech — simplest maximum entropy model | read (arXiv) |
+| 87 | Tkačik et al. 2015, PNAS 112:11508 — thermodynamics and signatures of criticality | read |
+| 88 | Tomen, Rotermund & Ernst 2014, Front Syst Neurosci 8 — marginally subcritical dynamics under attention | read |
+| 89 | Touboul & Destexhe 2010, PLoS ONE 5 — power laws from stochastic dynamics | read (touboul_2010 note) |
+| 90 | Williams-García, Moore, Beggs & Ortiz 2014, PRE 90:062714 — quasicritical dynamics, Widom line | read (arXiv) |
+| 91 | Wilting et al. 2018, Front Syst Neurosci 12:55 — reverberating regime enables rapid tuning | read |
+| 92* | Wilting & Priesemann 2018, Nat Commun 9:2325 — MR estimator, collective state without subsampling bias | read (supplement missing) |
+| 93 | Wilting & Priesemann 2019, Cereb Cortex — reverberating model of cortical spike propagation | read (arXiv) |
+| 94 | Yu et al. 2017, eLife 6 — maintained avalanche dynamics during task in primates | read |
+| 95* | Zierenberg, Wilting & Priesemann 2018, PRX 8:031018 — homeostatic plasticity and input shape network dynamics | read |
