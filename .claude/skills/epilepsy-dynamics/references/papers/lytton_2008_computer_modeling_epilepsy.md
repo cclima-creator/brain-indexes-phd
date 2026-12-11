@@ -8,9 +8,9 @@ How can computer models at different scales (stochastic, lumped/neural mass, det
 
 ## Data and methods
 - Narrative review; no new data. Worked examples taken from published models:
-  - Stochastic: Poisson vs clustered seizure times; two-state (seizure-prone/resistant) Markov models; 3-state hidden Markov model (Normal, Pre-seizure, Seizure; only Seizure observed) to evaluate prediction algorithms (Wong et al. 2007); 3-state Markov model (initial, remission, relapse) of clinical course in 602 children (Berg et al. 2004).
+  - Stochastic: Poisson vs clustered seizure times; two-state (seizure-prone/resistant) Markov models; 3-state hidden Markov model (Normal, Pre-seizure, Seizure; only Seizure observed) to evaluate prediction algorithms; 3-state Markov model (initial, remission, relapse) of clinical course in 602 children (Berg et al. 2004).
   - Lumped deterministic: Wilson-Cowan basis; Lopes da Silva et al. 2003 bistable absence model (Fig. 3); Wendling et al. 2002 MTLE model (Fig. 4: slow vs fast inhibition parameter plane, route to seizure by reducing slow dendritic inhibition).
-  - Detailed networks: dentate gyrus sprouting/hilar cell loss with graph analysis (Dyhrfjeld-Johnsen/Morgan & Soltesz type models); van Drongelen et al. 2005 656-neuron neocortical model (4 cell types) where reducing excitatory coupling produces seizure-like bursting ("disexcitatory ictogenesis"), later confirmed in mouse slices.
+  - Detailed networks: dentate gyrus sprouting/hilar cell loss with database and directed-graph models; van Drongelen et al. 2005 656-neuron neocortical model (4 cell types) where reducing excitatory coupling produces seizure-like bursting ("disexcitatory ictogenesis"), later confirmed in mouse slices.
 
 ## Main results (as reviewed)
 - Childhood epilepsy Markov model: ~20% never remit; ~70% in remission after 4-5 years; remission persistence similar for 1-3 years to remit, slightly lower at 4 years.
@@ -21,7 +21,7 @@ How can computer models at different scales (stochastic, lumped/neural mass, det
 - Detailed neocortical model: seizures from reduced excitation, contrary to the E/I-imbalance view; inhibition can be effectively excitatory (thalamic rebound bursts in absence).
 
 ## Claims about criticality / dynamics and the evidence behind them
-- Epilepsy as a "dynamical disease" (Mackey & Glass); brain dynamics confined to low-dimensional attractors, justifying lumped models.
+- Epilepsy as a "dynamical disease"; brain dynamics confined to low-dimensional attractors, justifying lumped models.
 - Two routes to seizure: noise-induced transition between coexisting attractors (unpredictable) vs slow parameter change (predictable pre-ictal state). Different mechanisms can coexist even within one patient.
 - No avalanche-type criticality discussed; "critical periods" only in a developmental sense.
 
@@ -43,5 +43,4 @@ How can computer models at different scales (stochastic, lumped/neural mass, det
 - van Drongelen et al. 2005 (J Clin Neurophysiol / Prog Brain Res) - seizures from decreased excitation in a detailed model.
 - Berg et al. 2004 - Markov model of childhood epilepsy outcome.
 - Wilson & Cowan 1972 - population model basis.
-- Mackey & Milton / Glass - epilepsy as dynamical disease (ref 59).
-(Names above are given in the figure captions/text; exact years of some are from captions.)
+(All named in the text or figure captions; the reference list itself is not in the XML.)

@@ -19,3 +19,13 @@ and whether our data can say something.
 11. Should models be validated on responses to perturbation, not only on spontaneous seizures? (Pérez-Cervera 2021 yes; Saggio & Jirsa: VEP results robust to node model.) Directly relevant to IPS as a perturbation.
 12. Are critical-slowing-down indicators global or focal? Global (Maturana 2020; Wilkat 2019).
 13. Refractory period after a seizure, or a higher-risk cluster? Refractory (Jirsa 2014) vs cluster (Maturana 2020). For us: is a second PPR easier or harder to elicit?
+
+## From reading batch B (11 Dec 2026)
+
+14. Does scalp-EEG network "ictogenicity" measure seizure propensity, or volume conduction and power? Petkov 2014 and Lopes 2018 vs Schevon in Zaveri 2020; for us: lag-insensitive connectivity and power-matched controls for PS vs NPS.
+15. Self-limited vs self-sustained PPR as excitable vs bistable dynamics (Lytton 2008: noise-induced seizures have no pre-ictal state, parameter-drift ones do).
+16. Is long memory in seizure timing evidence of criticality, or of rate modulation by slow cycles? Cook 2014 vs Schroeder 2020, Baud 2018.
+17. One seizure pathway per patient or a state-dependent spectrum? Schroeder 2020 vs Schulze-Bonhage (Zaveri 2020). For PPR: dependence on vigilance and time of day.
+18. Is spread set by structure alone or structure × excitability? Proix 2017 vs Olmi 2019, Goodfellow 2016. For PPR: posterior vs generalized PPR.
+19. Epilepsy as failure of self-organized criticality (Meisel) or a learned plastic state (Lehnertz), both in Zaveri 2020.
+20. Hijacked physiological network or new network? (Zaveri vs Schevon, Zaveri 2020). Reflex photosensitive epilepsy is a strong case for "hijacked".
