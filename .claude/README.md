@@ -11,6 +11,7 @@ Claude.ai, quindi si scrivono una volta sola. In Claude Code ogni skill ha anche
 | sistemi dinamici, dimensionalità, attrattori | `dynamical-systems-brain` | `dynsys-expert` |
 | il tuo surrogato (stile testi e figure) | `my-style` | `my-surrogate` |
 | epilessia come malattia dinamica (modelli, transizioni, VEP) | `epilepsy-dynamics` | `epilepsy-dynsys-expert` |
+| EEG intracranico nell'epilessia (SEEG, HFO, CCEP, zona epilettogena) | `ieeg-epilepsy` | `ieeg-epilepsy-expert` |
 
 ## Claude Code
 Già attivi in questo repository. Esempi:
