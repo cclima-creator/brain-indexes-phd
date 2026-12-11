@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Promemoria (CLAUDE.md): 1) usa le funzioni e i config del repo, non una tua versione; 2) verifica con dati di risposta nota prima di consegnare; 3) indica file/riga di ogni numero o di che e una stima; 4) se tocchi filtri/figure/numeri esegui python3 -m pytest -q docs/methodology_paper/test_paper_filters.py. Dichiara nella risposta quale verifica hai fatto.'"
+          }
+        ]
+      }
+    ]
+  }
+}
