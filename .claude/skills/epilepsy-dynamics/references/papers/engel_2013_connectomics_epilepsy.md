@@ -1,5 +1,5 @@
 # Connectomics and epilepsy
-- Engel J Jr, Thompson PM, Stern JM, Staba RJ, Bragin A, Mody I. 2013. Current Opinion in Neurology 26(2):186-194. DOI: 10.1097/WCO.0b013e32835ee5b8. Source: PubMed Central PMC4064674 (full text; reference list not in the PMC text). Note: the reading list gives "Engel, Stern, Bragin & Mody"; the PMC author list was not returned by the tool, so check the full author list on the article.
+- Engel J Jr, Thompson PM, Stern JM, Staba RJ, Bragin A, Mody I. 2013. Current Opinion in Neurology 26(2):186-194. DOI: 10.1097/WCO.0b013e32835ee5b8. Source: PubMed Central PMC4064674 (full text; reference list not in the PMC text).
 - Type: review
 - Read: full
 

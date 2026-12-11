@@ -1,45 +1,47 @@
 # Computer modeling of epilepsy
-- Lytton WW. 2008. Nature Reviews Neuroscience 9(8):626-637. DOI: 10.1038/nrn2416. Source: PubMed Central PMC2739976 (author manuscript, full text incl. boxes and figure legends)
+- Lytton WW. 2008. Nature Reviews Neuroscience 9(8):626-637. DOI: 10.1038/nrn2416. Source: PubMed Central PMC2739976 (author manuscript, full text XML)
 - Type: review
-- Read: full
+- Read: full (text, boxes, figure captions)
 
 ## Question
-How can computer models at different levels (stochastic, lumped/mean-field, detailed network) tie together the multiscale, multifactorial causes of epilepsy, focusing on childhood absence epilepsy and mesial temporal lobe epilepsy (MTLE)?
+How can computer models at different scales (stochastic, lumped/neural mass, detailed neuronal networks, static database/graph models) help understand, classify, predict and treat epilepsy, illustrated with childhood absence epilepsy and medial temporal lobe epilepsy (MTLE)?
 
 ## Data and methods
-No new data. Model classes reviewed: static models (databases, ontologies, graphs), stochastic models (Poisson, Markov, hidden Markov), lumped deterministic models (Wilson-Cowan-type; Lopes da Silva 2003 absence model; Wendling 2002 MTLE model), detailed compartmental network models (dentate gyrus sprouting; van Drongelen 2005 neocortical model, 656 neurons, 4 cell types).
+- Narrative review; no new data. Worked examples taken from published models:
+  - Stochastic: Poisson vs clustered seizure times; two-state (seizure-prone/resistant) Markov models; 3-state hidden Markov model (Normal, Pre-seizure, Seizure; only Seizure observed) to evaluate prediction algorithms (Wong et al. 2007); 3-state Markov model (initial, remission, relapse) of clinical course in 602 children (Berg et al. 2004).
+  - Lumped deterministic: Wilson-Cowan basis; Lopes da Silva et al. 2003 bistable absence model (Fig. 3); Wendling et al. 2002 MTLE model (Fig. 4: slow vs fast inhibition parameter plane, route to seizure by reducing slow dendritic inhibition).
+  - Detailed networks: dentate gyrus sprouting/hilar cell loss with graph analysis (Dyhrfjeld-Johnsen/Morgan & Soltesz type models); van Drongelen et al. 2005 656-neuron neocortical model (4 cell types) where reducing excitatory coupling produces seizure-like bursting ("disexcitatory ictogenesis"), later confirmed in mouse slices.
 
-## Main results (points worth keeping)
-- Epilepsy as "dynamical disease": disorder of the brain's own dynamics.
-- "River of epilepsy" (Fig. 1): multifactorial causes; combining two epilepsy genes can reduce seizure propensity; a single mutation gives different phenotypes in different brains.
-- Seizure timing: Poisson for some, but clustering/cyclicity in others; two-state (seizure-prone vs resistant) models; an HMM with Normal / Pre-seizure / Seizure states (only Seizure observable) shows frequent Pre-seizure <-> Seizure transitions (a cause of clustering) and that prediction is only meaningful if a pre-seizure state exists.
-- Clinical course: 3-state Markov (initial / remission / relapse) fit to 602 children: ~20% never remit; ~70% in remission after 4-5 years (Berg et al. 2004).
-- Two routes to seizure in lumped models: (1) absence (Lopes da Silva 2003, Fig. 3): bistability, normal and seizure attractors separated by a separatrix; in the epileptic brain the attractors are closer so noise triggers transitions -> no pre-seizure state, unpredictable; (2) MTLE (Wendling 2002, Fig. 4): a slow parameter (dendritic slow inhibition) drifts through parameter space from normal through pre-seizure patterns to seizure -> predictable. A drifting parameter is really a slow state variable.
-- Detailed models: dentate gyrus sprouting yields maximal activation at intermediate pathology (sprouting + hilar cell loss); a few surviving mossy cells suffice for propagation; sprouting makes the graph more small-world (hubs).
-- Disexcitatory ictogenesis: in van Drongelen's neocortical model, REDUCING excitatory strength produced seizure-like bursting; later confirmed in mouse slices. E/I balance is not a universal explanation; in absence, inhibition is effectively excitatory via thalamic rebound bursts.
-- Drug "dirtiness" (multiple targets) may be essential for efficacy.
+## Main results (as reviewed)
+- Childhood epilepsy Markov model: ~20% never remit; ~70% in remission after 4-5 years; remission persistence similar for 1-3 years to remit, slightly lower at 4 years.
+- HMM of prediction: frequent pre-seizure <-> seizure transitions explain clustering; meaningful prediction requires a pre-seizure state.
+- Absence (bistable) model: attractors close together -> noise triggers seizures -> no pre-seizure state -> not predictable from EEG, but triggers can be identified and avoided.
+- MTLE (Wendling): parameter drift through normal -> pre-seizure -> seizure regions -> predictable seizures (slow parameter must be promoted to a slow state variable).
+- DG model: maximal activity at intermediate pathology (sprouting + hilar cell loss); few surviving mossy cells suffice for propagation; sprouting makes the network more small-world (hubs).
+- Detailed neocortical model: seizures from reduced excitation, contrary to the E/I-imbalance view; inhibition can be effectively excitatory (thalamic rebound bursts in absence).
 
 ## Claims about criticality / dynamics and the evidence behind them
-- Brain dynamics live on low-dimensional attractors (justification for lumped models), supported by the existence of distinct EEG rhythms (argument, not test).
-- Predictability depends on transition type (noise-induced in bistable vs parameter-driven): conceptual, from models.
-- "Critical periods" in development mentioned in the sense of vulnerable windows, not criticality.
+- Epilepsy as a "dynamical disease" (Mackey & Glass); brain dynamics confined to low-dimensional attractors, justifying lumped models.
+- Two routes to seizure: noise-induced transition between coexisting attractors (unpredictable) vs slow parameter change (predictable pre-ictal state). Different mechanisms can coexist even within one patient.
+- No avalanche-type criticality discussed; "critical periods" only in a developmental sense.
 
 ## Limitations and criticisms
-- Stated: detailed models are opaque (attractors not visualizable); no wiring diagram; computational cost.
-- Own: older review (2008), no network/whole-brain personalized models; the claim that noise-induced seizures have no precursor ignores possible slow modulation of the barrier height (later work on multiday rhythms shows risk does vary).
+- Stated: many works omitted; detailed models are hard to interpret in terms of attractors; lack of wiring diagrams and computing power.
+- Own: 2008 vintage - predates Epileptor (2014), dynamotypes, VEP, BNI and the critical-slowing-down debate; claims about unpredictability of bistable seizures were later nuanced (excitability fluctuations and multidien cycles make even noise-driven seizures partly forecastable).
 
 ## Relevance to this project
-- PPR: the absence/bistable picture (Lopes da Silva 2003) is the classic frame for the PPR as an input-triggered jump between coexisting attractors; flashes act as perturbations rather than noise. Distinguishing this from a parameter-drift route (Wendling 2002) is exactly what could be probed by looking for pre-PPR changes in our IPS trials (variance, autocorrelation, spectral shifts).
-- Chaos/criticality axes: an attractor-switching (bistable) mechanism predicts no critical slowing before the PPR; a bifurcation route predicts slowing. Our indices (autocorrelation, avalanche statistics) during the seconds before PPR onset in PS patients are the test, with the caveat that IPS-locked responses dominate and must be removed first.
-- Scalp limits: ~19 channels and 5-ICA reconstruction cannot isolate thalamocortical loops; lumped models should be fitted at component level.
+- Axes: Chaos/dynamics (attractors, bistability) and Power (Wendling model parameters map to spectral changes).
+- PPR: the photoparoxysmal response is a reflex, stimulus-triggered transition; in the Lytton/Lopes da Silva framing the IPS acts as the perturbation (or as a slow drive that deforms the attractors). Photosensitive patients would be those whose seizure attractor lies close to the normal one (small barrier) so a periodic visual input pushes the state across; this predicts no pre-PPR warning in the bistable case but a dependence on stimulus parameters (flash frequency, duration). The "disexcitatory" and "inhibition can excite" examples are a reminder that "cortical hyperexcitability" in photosensitivity need not mean simply more excitation (e.g. GABAergic rebound or resonance).
+- Scalp EEG limits (19 channels, volume conduction, 5-ICA reconstruction, AC-coupled) do not affect the conceptual message; but low-dimensional attractor reconstructions from our data are bounded by the ~5 independent components.
 
 ## Key equations / definitions
-- Dynamical system = equations + parameters + initial conditions; attractor; separatrix; noise-induced vs parameter-induced transition.
-- Disexcitatory ictogenesis: seizure-like activity from reduced excitation.
+- None explicit (conceptual; Markov and HMM state descriptions; Wilson-Cowan excitatory/inhibitory populations).
 
 ## Related papers cited that we should know
-- Lopes da Silva et al. 2003 - bistable absence model (noted in dynamical-systems-brain).
-- Wendling et al. 2002 - MTLE lumped model; slow dendritic inhibition reduction (no full text in our list).
-- van Drongelen et al. 2005 - disexcitatory seizure transition in a detailed neocortical model.
-- Berg et al. 2004 - 3-state Markov model of childhood epilepsy course.
-- Ref. 162 (authors not named in text) - hidden Markov model (Normal, Pre-seizure, Seizure) to evaluate seizure-prediction algorithms.
+- Lopes da Silva et al. 2003 (Epilepsia) - bistable absence model (Fig. 3).
+- Wendling et al. 2002 (Eur J Neurosci) - MTLE neural mass model (Fig. 4).
+- van Drongelen et al. 2005 (J Clin Neurophysiol / Prog Brain Res) - seizures from decreased excitation in a detailed model.
+- Berg et al. 2004 - Markov model of childhood epilepsy outcome.
+- Wilson & Cowan 1972 - population model basis.
+- Mackey & Milton / Glass - epilepsy as dynamical disease (ref 59).
+(Names above are given in the figure captions/text; exact years of some are from captions.)
