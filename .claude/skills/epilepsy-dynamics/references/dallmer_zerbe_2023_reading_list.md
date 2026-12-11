@@ -10,7 +10,7 @@ the others (surgery outcome, guidelines, devices) are read after, more briefly.
 
 | # | reference | priority | status |
 |---|---|---|---|
-| 0 | Dallmer-Zerbe, Jiruska & Hlinka 2023, Epilepsia 64:2221 — the review itself | P1 | todo |
+| 0 | Dallmer-Zerbe, Jiruska & Hlinka 2023, Epilepsia 64:2221 — the review itself | P1 | no full text (ask the author for the PDF) |
 | S | Strogatz, *Nonlinear Dynamics and Chaos* 3rd ed. 2024 (book, shared with dynsys-expert: notes in `dynamical-systems-brain/references/books/strogatz_3ed/`) | P1 | todo |
 | B | Milton & Jung (eds.) 2003, *Epilepsy as a Dynamic Disease*, Springer (book, chapter by chapter) | P1 | todo |
 | 1 | WHO 2019 — Epilepsy fact sheet | P2 | todo |
@@ -30,14 +30,14 @@ the others (surgery outcome, guidelines, devices) are read after, more briefly.
 | 15 | Gleichgerrcht, Kocher & Bonilha 2015, Epilepsia 56:1660 — connectomics and graph theory in epilepsy | P2 | todo |
 | 16 | Englot, Konrad & Morgan 2016, Epilepsia 57:1546 — regional and global connectivity in focal epilepsy | P2 | todo |
 | 17 | Jiruska, de Curtis & Jefferys 2014, Int Rev Neurobiol 114:1 — modern concepts of focal epileptic networks | P2 | todo |
-| 18 | Avanzini et al. 2012, Epilepsia 53:771 — the system epilepsies (relevant to photosensitivity) | P1 | todo |
+| 18 | Avanzini et al. 2012, Epilepsia 53:771 — the system epilepsies (relevant to photosensitivity) | P1 | no full text |
 | 19 | Lopes da Silva et al. 2003, Epilepsia 44(s12):72 — epilepsies as dynamical diseases: transition models | P1 | read (dynamical-systems-brain/references/papers: Lopes da Silva 2003) |
-| 20 | Kalitzin et al. 2019, Neurobiol Dis 130:104488 — epilepsy as multistate network of oscillators | P1 | todo |
-| 21 | Jirsa et al. 2017, NeuroImage 145:377 — the Virtual Epileptic Patient | P1 | todo |
-| 22 | Jirsa, Stacey, Quilichini, Ivanov & Bernard 2014, Brain 137:2210 — on the nature of seizure dynamics (Epileptor) | P1 | todo |
+| 20 | Kalitzin et al. 2019, Neurobiol Dis 130:104488 — epilepsy as multistate network of oscillators | P1 | no full text |
+| 21 | Jirsa et al. 2017, NeuroImage 145:377 — the Virtual Epileptic Patient | P1 | no full text |
+| 22 | Jirsa, Stacey, Quilichini, Ivanov & Bernard 2014, Brain 137:2210 — on the nature of seizure dynamics (Epileptor) | P1 | read |
 | 23 | Baud & Rao 2018, Neurology 91:967 — gauging seizure risk | P2 | todo |
-| 24 | Baud et al. 2018, Nat Commun 9:88 — multi-day rhythms modulate seizure risk | P1 | todo |
-| 25 | Maturana et al. 2020, Nat Commun 11:2172 — critical slowing down as biomarker of seizure susceptibility | P1 | todo |
+| 24 | Baud et al. 2018, Nat Commun 9:88 — multi-day rhythms modulate seizure risk | P1 | read |
+| 25 | Maturana et al. 2020, Nat Commun 11:2172 — critical slowing down as biomarker of seizure susceptibility | P1 | read |
 | 26 | Saggio et al. 2020, eLife 9:e55632 — taxonomy of seizure dynamotypes | P1 | read (dynamical-systems-brain/references/papers: Saggio 2020) |
 | 27 | Holt & Netoff 2013, Exp Neurol 244:75 — computational modeling for the experimental neurologist | P2 | todo |
 | 28 | Lytton 2008, Nat Rev Neurosci 9:626 — computer modelling of epilepsy | P2 | todo |
@@ -47,7 +47,7 @@ the others (surgery outcome, guidelines, devices) are read after, more briefly.
 | 32 | An, Kang & Lee 2020, J Epilepsy Res 10:8 — AI and computational approaches for epilepsy | P2 | todo |
 | 33 | Bansal, Nakuci & Muldoon 2018, Curr Opin Neurobiol 52:42 — personalized brain network models | P2 | todo |
 | 34 | Sun, Sohrabpour, Worrell & He 2022, PNAS 119:e2201128119 — DNNs constrained by neural mass models for source imaging | P2 | todo |
-| 35 | Saggio & Jirsa 2022, in Complex Systems Approach to Epilepsy, ch. 41 — phenomenological mesoscopic seizure models | P1 | todo |
+| 35 | Saggio & Jirsa 2022, in Complex Systems Approach to Epilepsy, ch. 41 — phenomenological mesoscopic seizure models | P1 | read (arXiv 2007.02783 preprint) |
 | 36 | Taylor, Kaiser & Dauwels 2014, J Neurosci Methods 236:51 — structural-connectivity whole-brain modelling in epilepsy | P2 | todo |
 | 37 | Engel et al. 2003, Neurology 60:538 — practice parameter: temporal lobe and neocortical resections | P2 | todo |
 | 38 | Englot, Birk & Chang 2017, Neurosurg Rev 40:181 — seizure outcomes in nonresective surgery | P2 | todo |
@@ -68,15 +68,15 @@ the others (surgery outcome, guidelines, devices) are read after, more briefly.
 | 53 | Wilke, Worrell & He 2011, Epilepsia 52:84 — graph analysis of epileptogenic networks | P2 | todo |
 | 54 | Zubler et al. 2015, Brain Topogr 28:305 — functional hubs of ictogenic networks | P2 | todo |
 | 55 | Moraes et al. 2021, Epilepsy Behav 121:106838 — epilepsy as a dynamical system: paradigm shift | P2 | todo |
-| 56 | Terry, Benjamin & Richardson 2012, Epilepsia 53:e166 — seizure generation: nodes and networks | P1 | todo |
+| 56 | Terry, Benjamin & Richardson 2012, Epilepsia 53:e166 — seizure generation: nodes and networks | P1 | no full text |
 | 57 | Scheffer et al. 2009, Nature 461:53 — early-warning signals for critical transitions | P1 | read (dynamical-systems-brain/references/papers: Scheffer 2009) |
-| 58 | Chang et al. 2018, Nat Neurosci 21:1742 — loss of network resilience precedes seizures | P1 | todo |
-| 59 | Wilkat, Rings & Lehnertz 2019, Chaos 29:091104 — no evidence for critical slowing down before human seizures | P1 | todo |
-| 60 | Pérez-Cervera & Hlinka 2021, PLoS Comput Biol 17:e1008521 — perturbations trigger and delay seizures (slow-fast oscillators) | P1 | todo |
-| 61 | Wendling, Bartolomei, Bellanger & Chauvel 2002, Eur J Neurosci 15:1499 — fast activity from impaired dendritic GABA inhibition | P1 | todo |
-| 62 | Kalitzin, Velis & Lopes da Silva 2010, Epilepsy Behav 17:310 — stimulation-based anticipation and control of transitions | P1 | todo |
-| 63 | Amari 1977, Biol Cybern 27:77 — pattern formation in lateral-inhibition neural fields | P1 | todo |
-| 64 | Suffczynski, Kalitzin & Lopes da Silva 2004, Neuroscience 126:467 — nonconvulsive epilepsy in a bistable network | P1 | todo |
+| 58 | Chang et al. 2018, Nat Neurosci 21:1742 — loss of network resilience precedes seizures | P1 | read |
+| 59 | Wilkat, Rings & Lehnertz 2019, Chaos 29:091104 — no evidence for critical slowing down before human seizures | P1 | read (arXiv version) |
+| 60 | Pérez-Cervera & Hlinka 2021, PLoS Comput Biol 17:e1008521 — perturbations trigger and delay seizures (slow-fast oscillators) | P1 | read |
+| 61 | Wendling, Bartolomei, Bellanger & Chauvel 2002, Eur J Neurosci 15:1499 — fast activity from impaired dendritic GABA inhibition | P1 | no full text |
+| 62 | Kalitzin, Velis & Lopes da Silva 2010, Epilepsy Behav 17:310 — stimulation-based anticipation and control of transitions | P1 | no full text |
+| 63 | Amari 1977, Biol Cybern 27:77 — pattern formation in lateral-inhibition neural fields | P1 | no full text |
+| 64 | Suffczynski, Kalitzin & Lopes da Silva 2004, Neuroscience 126:467 — nonconvulsive epilepsy in a bistable network | P1 | no full text |
 | 65 | Ashourvan et al. 2020, J Neural Eng 17:026009 — model-based design for seizure control by stimulation | P2 | todo |
 | 66 | Gunnarsdottir et al. 2022, Brain 145:3901 — source-sink connectivity, interictal marker | P2 | todo |
 | 67 | Kini et al. 2019, Brain 142:3892 — virtual resection predicts surgical outcome | P2 | todo |
