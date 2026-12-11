@@ -54,7 +54,7 @@ Ordered from realistic to abstract:
 ### 2.3 Table 1 - Human brain modelling in epilepsy surgery (13 studies, row-by-row reconstruction)
 | study | n / epilepsy | data (modality, period) | model | connectivity | focus | outcome measure |
 |---|---|---|---|---|---|---|
-| An 2019 | 7 (possible overlap with Proix 2017 cohort per footnote "a" is for Goodfellow? - footnote a: potential overlap with Goodfellow 2016), partial, various | DW-MRI, peri-ictal | BNM Epileptor (Jirsa 2014) | SC | alternative resection for inoperable EZ; effectiveness, safety, minimal invasiveness | suppression ratio of seizure propagation (modularity analysis) |
+| An 2019 | 7 (footnote "a" attached here says "potentially overlapping sample with Goodfellow 2016" - odd, possibly an extraction/table error), partial, various | DW-MRI, peri-ictal | BNM Epileptor (Jirsa 2014) | SC | alternative resection for inoperable EZ; effectiveness, safety, minimal invasiveness | suppression ratio of seizure propagation (modularity analysis) |
 | Cao 2022 (Front Neurol) | 13 (6 F), 10-54 y, focal, 3 lesional | HD-EEG, MEG, T1-MRI, CT; ictal | NMM theta model (Wendling-type family) | FC | minimal invasiveness, EZ localization | BNI, NI |
 | Goodfellow 2016 | 16 (11 F), 19-59 y, various | iEEG, T1-MRI, CT; peri-ictal | NMM (Wendling 2002 family as listed) | FC | optimal resection, EZ, outcome prediction | BNI, NI, ΔBNI for several resected nodes |
 | Hutchings 2015 | 22 + 39 controls, left mTLE with hippocampal sclerosis | DW-MRI; interictal | BNM (Kalitzin 2010) | SC | optimal resection, EZ | escape time (time until 3rd node enters seizure state), improvement after resection |
