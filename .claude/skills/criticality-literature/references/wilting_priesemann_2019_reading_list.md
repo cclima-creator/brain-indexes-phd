@@ -41,38 +41,38 @@ author to put the PDF on Drive). Starred (*) = marked of special interest by the
 | 30 | Hahn et al. 2017, PLoS Comput Biol 13 — spontaneous activity transiently poised close to criticality | todo |
 | 31 | Haldeman & Beggs 2005, PRL 94:058101 — critical branching maximizes metastable states | todo |
 | 32 | Harris 1963, The Theory of Branching Processes (book) | todo |
-| 33 | Hasson et al. 2008, J Neurosci 28:2539 — hierarchy of temporal receptive windows | todo |
-| 34 | Hoffmann & Payton 2018, Sci Rep 8 — optimization by SOC | todo |
-| 35 | Honey et al. 2012, Neuron 76:423 — slow cortical dynamics, long timescales | todo |
-| 36 | Humplik & Tkačik 2017, PLoS Comput Biol 13 — population models capturing global coupling and criticality | todo |
-| 37 | Iyer et al. 2015, Brain 138:2206 — cortical burst dynamics in preterm infants | todo |
-| 38 | Jaeger, Maass & Principe 2007, Neural Networks 20:287 — echo state / liquid state machines (special issue) | todo |
-| 39 | Jensen 1998, Self-Organized Criticality (book) | todo |
-| 40 | Kinouchi & Copelli 2006, Nat Phys 2:348 — optimal dynamical range at criticality | todo |
-| 41 | Kossio et al. 2018, PRL 121:058301 — growing critical: SOC in a developing system | todo |
-| 42 | Latham & Nirenberg 2004, Neural Comput 16:1385 — computing and stability in cortical networks | todo |
-| 43 | Lee et al. 2019, NeuroImage 188:228 — critical dynamics, connectivity and states of consciousness | todo |
-| 44* | Levina, Herrmann & Geisel 2009, PRL 102:118110 — first model self-organizing to criticality over a large parameter range | todo |
-| 45 | Levina, Herrmann & Geisel 2007, Nat Phys 3:857 — dynamical synapses causing SOC | todo |
-| 46 | Levina & Priesemann 2017, Nat Commun 8:15140 — subsampling scaling | todo |
-| 47 | Linkenkaer-Hansen et al. 2001, J Neurosci 21:1370 — LRTC in human oscillations | todo |
-| 48 | Maass, Natschläger & Markram 2002, Neural Comput 14:2531 — liquid state machines | todo |
-| 49 | Markram et al. 2015, Cell 163:456 — neocortical microcircuit reconstruction | todo |
-| 50 | Martinello et al. 2017, PRX 7 — neutral theory and scale-free neural dynamics | todo |
-| 51 | Mazzoni et al. 2007, PLoS ONE 2 — dynamics of spontaneous activity in neuronal networks | todo |
-| 52 | Meisel, Bailey, Achermann & Plenz 2017, Sci Rep 7:11825 — decline of LRTC during sustained wakefulness | todo |
-| 53 | Meisel, Klaus, Vyazovskiy & Plenz 2017, J Neurosci 37:10114 — long- and short-range temporal correlations across vigilance | todo |
-| 54 | Miranda & Herrmann 1991, Physica A 175:339 — SOC with disorder and frustration | todo |
-| 55 | Mora & Bialek 2011, J Stat Phys 144:268 — are biological systems poised at criticality? | todo |
-| 56* | Muñoz 2018, Rev Mod Phys 90:031001 — colloquium (concepts of criticality in biology) | read (papers/munoz_2018_...) |
-| 57 | Murray et al. 2014, Nat Neurosci 17:1661 — hierarchy of intrinsic timescales | todo |
-| 58 | Nonnenmacher et al. 2017, PLoS Comput Biol 13 — criticality signatures from random subsampling | todo |
-| 59 | Palmigiano, Geisel, Wolf & Battaglia 2017, Nat Neurosci 20:1014 — information routing by transient synchrony | todo |
-| 60 | Palva et al. 2013, PNAS 110:3585 — LRTC and avalanches correlate with behavioural scaling laws | todo |
-| 61 | Pasquale et al. 2008, Neuroscience 153:1354 — avalanches in dissociated cortical networks | todo |
-| 62 | Petermann et al. 2009, PNAS 106:15921 — avalanches in awake monkeys | todo |
-| 63 | Pinheiro Neto, Spitzner & Priesemann — coarse sampling bias (then in preparation; find published version) | todo |
-| 64 | Poil et al. 2012, J Neurosci 32:9817 — avalanches and oscillations from balanced E/I | todo |
+| 33 | Hasson et al. 2008, J Neurosci 28:2539 — hierarchy of temporal receptive windows | read |
+| 34 | Hoffmann & Payton 2018, Sci Rep 8 — optimization by SOC | read |
+| 35 | Honey et al. 2012, Neuron 76:423 — slow cortical dynamics, long timescales | read |
+| 36 | Humplik & Tkačik 2017, PLoS Comput Biol 13 — population models capturing global coupling and criticality | read |
+| 37 | Iyer et al. 2015, Brain 138:2206 — cortical burst dynamics in preterm infants | abstract only (no full text: PDF needed) |
+| 38 | Jaeger, Maass & Principe 2007, Neural Networks 20:287 — echo state / liquid state machines (special issue) | not accessible (editorial) |
+| 39 | Jensen 1998, Self-Organized Criticality (book) | not accessible (book) |
+| 40 | Kinouchi & Copelli 2006, Nat Phys 2:348 — optimal dynamical range at criticality | read |
+| 41 | Kossio et al. 2018, PRL 121:058301 — growing critical: SOC in a developing system | read |
+| 42 | Latham & Nirenberg 2004, Neural Comput 16:1385 — computing and stability in cortical networks | abstract only |
+| 43 | Lee et al. 2019, NeuroImage 188:228 — critical dynamics, connectivity and states of consciousness | abstract only (priority: EEG distance-to-criticality) |
+| 44* | Levina, Herrmann & Geisel 2009, PRL 102:118110 — first model self-organizing to criticality over a large parameter range | abstract only |
+| 45 | Levina, Herrmann & Geisel 2007, Nat Phys 3:857 — dynamical synapses causing SOC | read |
+| 46 | Levina & Priesemann 2017, Nat Commun 8:15140 — subsampling scaling | read (SI missing) |
+| 47 | Linkenkaer-Hansen et al. 2001, J Neurosci 21:1370 — LRTC in human oscillations | read |
+| 48 | Maass, Natschläger & Markram 2002, Neural Comput 14:2531 — liquid state machines | abstract only |
+| 49 | Markram et al. 2015, Cell 163:456 — neocortical microcircuit reconstruction | read (SI missing) |
+| 50 | Martinello et al. 2017, PRX 7 — neutral theory and scale-free neural dynamics | read (arXiv; published PRX 7:041071) |
+| 51 | Mazzoni et al. 2007, PLoS ONE 2 — dynamics of spontaneous activity in neuronal networks | read |
+| 52 | Meisel, Bailey, Achermann & Plenz 2017, Sci Rep 7:11825 — decline of LRTC during sustained wakefulness | read (arXiv; Sci Rep 7:11825) |
+| 53 | Meisel, Klaus, Vyazovskiy & Plenz 2017, J Neurosci 37:10114 — long- and short-range temporal correlations across vigilance | read (arXiv; J Neurosci 2017) |
+| 54 | Miranda & Herrmann 1991, Physica A 175:339 — SOC with disorder and frustration | not accessible |
+| 55 | Mora & Bialek 2011, J Stat Phys 144:268 — are biological systems poised at criticality? | read (arXiv; verify DOI) |
+| 56* | Muñoz 2018, Rev Mod Phys 90:031001 — colloquium (concepts of criticality in biology) | read (munoz_2018 note) |
+| 57 | Murray et al. 2014, Nat Neurosci 17:1661 — hierarchy of intrinsic timescales | read (SI missing) |
+| 58 | Nonnenmacher et al. 2017, PLoS Comput Biol 13 — criticality signatures from random subsampling | read |
+| 59 | Palmigiano, Geisel, Wolf & Battaglia 2017, Nat Neurosci 20:1014 — information routing by transient synchrony | abstract only |
+| 60 | Palva et al. 2013, PNAS 110:3585 — LRTC and avalanches correlate with behavioural scaling laws | read (SI with threshold/bin/DFA range missing) |
+| 61 | Pasquale et al. 2008, Neuroscience 153:1354 — avalanches in dissociated cortical networks | abstract only |
+| 62 | Petermann et al. 2009, PNAS 106:15921 — avalanches in awake monkeys | read (SI missing) |
+| 63 | Pinheiro Neto, Spitzner & Priesemann — coarse sampling bias (then in preparation; find published version) | read (published PLoS Comput Biol 2022) |
+| 64 | Poil et al. 2012, J Neurosci 32:9817 — avalanches and oscillations from balanced E/I | read |
 | 65 | Ponce-Alvarez et al. 2018, Neuron — whole-brain crackling noise (zebrafish) | todo |
 | 66 | Priesemann, Munk & Wibral 2009, BMC Neurosci 10:40 — subsampling effects in avalanche distributions | todo |
 | 67 | Priesemann & Shriki 2018, PLoS Comput Biol 14:e1006081 — time-varying drive and apparent criticality | todo |
