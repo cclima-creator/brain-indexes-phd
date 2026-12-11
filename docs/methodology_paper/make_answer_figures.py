@@ -35,22 +35,39 @@ def save(fig, name):
 
 # ---------------------------------------------------------------- 1 FIR vs IIR
 def fir_iir():
+    """The two filters actually used: MNE default FIR 1-40 Hz and Butterworth 1-45 Hz order 4 applied with
+    sosfiltfilt (forward + backward, so the gain in dB is doubled)."""
+    import mne
     fs = 250
-    fir = signal.firwin(413, [1, 40], pass_zero=False, fs=fs)            # ~ MNE-like length
+    fir = mne.filter.create_filter(None, fs, 1, 40, verbose=False)
     sos = signal.butter(4, [1, 45], "bandpass", fs=fs, output="sos")
     imp = np.zeros(1000); imp[500] = 1
-    iir = signal.sosfilt(sos, imp)
-    fig, axs = plt.subplots(1, 2, figsize=(12, 3.6))
-    t = (np.arange(1000) - 500) / fs
-    axs[0].plot((np.arange(fir.size) - fir.size // 2) / fs, fir / np.abs(fir).max(), color=BLUE, lw=1.4, label="FIR (finite, symmetric)")
-    axs[0].plot(t, iir / np.abs(iir).max() - 1.3, color=ORANGE, lw=1.4, label="IIR Butterworth (infinite, decaying)")
-    axs[0].set_xlim(-1, 2); axs[0].set_yticks([]); axs[0].set_xlabel("time (s)"); axs[0].legend(frameon=False, fontsize=8.5)
-    T(axs[0], "A  Risposta a un impulso")
-    w, h = signal.freqz(fir, worN=4096, fs=fs); w2, h2 = signal.sosfreqz(sos, worN=4096, fs=fs)
-    axs[1].plot(w, 20 * np.log10(np.abs(h) + 1e-12), color=BLUE, label="FIR 1–40 Hz")
-    axs[1].plot(w2, 20 * np.log10(np.abs(h2) + 1e-12), color=ORANGE, label="Butterworth 1–45 Hz, ordine 4")
-    axs[1].set_ylim(-80, 5); axs[1].set_xlim(0, 80); axs[1].set_xlabel("frequency (Hz)"); axs[1].set_ylabel("gain (dB)")
-    axs[1].legend(frameon=False, fontsize=8.5); T(axs[1], "B  Quali frequenze passano")
+    iir = signal.sosfiltfilt(sos, imp)
+    fig, axs = plt.subplots(1, 2, figsize=(13, 4.2))
+    ax = axs[0]
+    tf = (np.arange(fir.size) - fir.size // 2) / fs
+    ax.plot(tf, fir / np.abs(fir).max(), color=BLUE, lw=1.2, label="FIR (MNE): finito, dura %.1f s" % (fir.size / fs))
+    ax.plot((np.arange(1000) - 500) / fs, iir / np.abs(iir).max() - 1.4, color=ORANGE, lw=1.2,
+            label="Butterworth, avanti e indietro")
+    ax.set_xlim(-2, 2); ax.set_yticks([]); ax.set_xlabel("time (s)"); ax.legend(frameon=False, fontsize=8.5)
+    T(ax, "A  Risposta a un impulso")
+    ax = axs[1]
+    w, h = signal.freqz(fir, worN=8192, fs=fs); w2, h2 = signal.sosfreqz(sos, worN=8192, fs=fs)
+    g1 = np.abs(h); g2 = np.abs(h2) ** 2                       # filtfilt: modulo al quadrato
+    ax.plot(w, g1, color=BLUE, lw=2, label="FIR MNE 1–40 Hz")
+    ax.plot(w2, g2, color=ORANGE, lw=2, label="Butterworth 1–45 Hz (filtfilt)")
+    for f0 in (50,):
+        i1, i2 = np.argmin(abs(w - f0)), np.argmin(abs(w2 - f0))
+        ax.axvline(f0, color=INK2, ls=":", lw=1)
+        ax.annotate(f"×{g2[i2]:.2f}", (f0, g2[i2]), (f0 + 4, g2[i2] + 0.2), color=ORANGE, fontsize=10,
+                    arrowprops=dict(arrowstyle="->", color=ORANGE))
+        ax.annotate(f"×{g1[i1]:.3f}", (f0, g1[i1]), (f0 + 4, 0.08), color=BLUE, fontsize=10,
+                    arrowprops=dict(arrowstyle="->", color=BLUE))
+    ax.text(50.5, 1.02, "50 Hz (rete)", fontsize=8.5, color=INK2)
+    ax.set_xlim(0, 80); ax.set_ylim(0, 1.1); ax.set_xlabel("frequency (Hz)")
+    ax.set_ylabel("fattore per cui si moltiplica l'ampiezza")
+    ax.legend(frameon=False, fontsize=8.5, loc="center left")
+    T(ax, "B  Quanto di ogni frequenza resta (scala lineare)")
     fig.tight_layout(); save(fig, "a01_fir_iir.png")
 
 

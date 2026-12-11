@@ -68,6 +68,20 @@ bullet("FIR: sempre stabile, fase lineare per costruzione (con il filtraggio zer
 bullet("IIR Butterworth: pochi coefficienti, risposta piatta in banda passante, transizione più dolce; applicato "
        "avanti e indietro (sosfiltfilt) diventa anch'esso a fase zero.")
 img(A / "a01_fir_iir.png")
+para("**Come leggere B.** L'asse verticale è il fattore per cui viene moltiplicata l'ampiezza di ogni frequenza: 1 = "
+     "passa intatta, 0.5 = dimezzata, 0 = eliminata. Non diventa mai negativo. Spesso lo stesso fattore si scrive in "
+     "decibel: dB = 20·log10(fattore), quindi 0 dB = ×1, −6 dB ≈ ×0.5, −20 dB = ×0.1, −40 dB = ×0.01, −60 dB = "
+     "×0.001. Un valore negativo in dB vuol dire solo «fattore minore di 1»: un'oscillazione a 50 Hz di 10 µV "
+     "attenuata di −12 dB esce a circa 2.5 µV, non a −10 µV. (Sulla potenza il fattore va al quadrato.)")
+bullet("Butterworth (ordine 4, taglio a 45 Hz, applicato avanti e indietro): a 40 Hz ×0.77, a 45 Hz ×0.5, a 50 Hz "
+       "×0.25, a 60 Hz ×0.04, a 70 Hz ×0.005, a 80 Hz ×0.001. Il calo è graduale perché un IIR di ordine 4 ha una "
+       "pendenza limitata; quindi tra 45 e 60 Hz resta ancora un po' di segnale (inclusa l'eventuale rete a 50 Hz), "
+       "sopra 70 Hz praticamente nulla.")
+bullet("FIR di MNE (1–40 Hz): MNE sceglie da solo una banda di transizione di 10 Hz sopra i 40 Hz, quindi ×1 fino "
+       "a 40 Hz, ×0.5 a 45 Hz, ×0.003 a 50 Hz e meno di ×0.001 oltre. In scala dB, dopo 50 Hz si vedono delle "
+       "«oscillazioni»: sono le piccole ondulazioni residue (lobi laterali) dovute al fatto che il filtro ideale è "
+       "stato troncato a una lunghezza finita con una finestra di Hamming; le punte verso il basso sono frequenze "
+       "eliminate esattamente. Restano tutte sotto circa −50 dB (fattore < 0.003), cioè irrilevanti.")
 para("Nel codice: le valanghe usano mne.filter.filter_data (FIR, default MNE, 1–40 Hz); caos e sincronia usano "
      "Butterworth di ordine 4 in SOS, zero-phase (1–45 Hz). Per lo scopo (ottenere bande) sono equivalenti; la "
      "differenza pratica è la ripidità del taglio (B) e i transitori ai bordi (A: l'IIR ha una coda più lunga, per "
