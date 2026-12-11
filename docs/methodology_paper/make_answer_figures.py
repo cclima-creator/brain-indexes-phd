@@ -67,7 +67,7 @@ def fir_iir():
     ax.set_xlim(0, 80); ax.set_ylim(0, 1.1); ax.set_xlabel("frequency (Hz)")
     ax.set_ylabel("fattore per cui si moltiplica l'ampiezza")
     ax.legend(frameon=False, fontsize=8.5, loc="center left")
-    T(ax, "B  Quanto di ogni frequenza resta (scala lineare)")
+    T(ax, "B  Quanto di ogni frequenza resta (scala lineare, fs = 250 Hz)")
     fig.tight_layout(); save(fig, "a01_fir_iir.png")
 
 
