@@ -99,3 +99,5 @@ Implication for this project: our avalanches come from thresholded scalp EEG (`a
 - `edgeofpy` (Toker / Maschke) — 0-1 chaos test, λmax, DCC.
 - NBT / `crosci` — DFA and fE/I.
 - `specparam` / FOOOF (Donoghue et al. 2020, *Nat Neurosci*) — aperiodic exponent.
+
+- Deco, Ponce-Alvarez et al. 2014, J Neurosci — feedback inhibition control fits empirical FC better and more robustly than tuning to the edge of a bifurcation (note in `dynamical-systems-brain/references/papers/deco_2014_local_ei_ratio_fic.md`): a good fit without fine-tuned criticality.

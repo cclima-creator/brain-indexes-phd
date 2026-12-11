@@ -7,6 +7,7 @@ limits, relevance to our 4 axes and the PPR dataset). Already read in other skil
 - Stefanescu et al. 2012 → `../../../dynamical-systems-brain/references/papers/`
 - Scheffer et al. 2009 → `../../../dynamical-systems-brain/references/papers/`
 - Iasemidis 1990 → `../../../dynamical-systems-brain/references/papers/`
+- Millán 2024 (epidemic spreading), Ghosh/Dallmer-Zerbe 2025 (amplitude entropy), Makaram 2026 (low-entropy zones), Deco 2014 (FIC) → `../../../dynamical-systems-brain/references/papers/`
 - Meisel 2012, Zimmern 2020 → `../../../criticality-literature/references/papers/`
 
 | file | paper | one line |
